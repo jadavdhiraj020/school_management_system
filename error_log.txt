@@ -1,0 +1,94 @@
+﻿c:\Users\jadav\Coding\DJANGO
+\school_management_system\my
+env\Scripts\python.exe : 
+Traceback (most recent call 
+last):
+At line:1 char:1
++ c:\Users\jadav\Coding\DJAN
+GO\school_management_system\
+myenv\Scripts\p ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~
+    + CategoryInfo          
+    : NotSpecified: (Trace  
+  back (most recent call    
+ last)::String) [], Remo    
+teException
+    + FullyQualifiedErrorId 
+    : NativeCommandError
+ 
+  File "c:\Users\jadav\Codin
+g\DJANGO\school_management_s
+ystem\manage.py", line 24, 
+in <module>
+    main()
+  File "c:\Users\jadav\Codin
+g\DJANGO\school_management_s
+ystem\manage.py", line 20, 
+in main
+    execute_from_command_lin
+e(sys.argv)
+  File "C:\Users\jadav\Codin
+g\DJANGO\school_management_s
+ystem\myenv\Lib\site-package
+s\django\core\management\__i
+nit__.py", line 442, in 
+execute_from_command_line
+    utility.execute()
+  File "C:\Users\jadav\Codin
+g\DJANGO\school_management_s
+ystem\myenv\Lib\site-package
+s\django\core\management\__i
+nit__.py", line 416, in 
+execute
+    django.setup()
+  File "C:\Users\jadav\Codin
+g\DJANGO\school_management_s
+ystem\myenv\Lib\site-package
+s\django\__init__.py", line 
+24, in setup
+    apps.populate(settings.I
+NSTALLED_APPS)
+  File "C:\Users\jadav\Codin
+g\DJANGO\school_management_s
+ystem\myenv\Lib\site-package
+s\django\apps\registry.py", 
+line 124, in populate
+    app_config.ready()
+  File "c:\Users\jadav\Codin
+g\DJANGO\school_management_s
+ystem\students\apps.py", 
+line 8, in ready
+    import students.signals
+  File "c:\Users\jadav\Codin
+g\DJANGO\school_management_s
+ystem\students\signals.py", 
+line 5, in <module>
+    from subjects.models 
+import Subject
+  File "c:\Users\jadav\Codin
+g\DJANGO\school_management_s
+ystem\subjects\models.py", 
+line 3, in <module>
+    from 
+school_class.models import 
+Class
+  File "c:\Users\jadav\Codin
+g\DJANGO\school_management_s
+ystem\school_class\models.py
+", line 4, in <module>
+    class 
+Class(models.Model):
+  File "C:\Users\jadav\Codin
+g\DJANGO\school_management_s
+ystem\myenv\Lib\site-package
+s\django\db\models\base.py",
+ line 136, in __new__
+    raise RuntimeError(
+RuntimeError: Model class 
+school_class.models.Class 
+doesn't declare an explicit 
+app_label and isn't in an 
+application in 
+INSTALLED_APPS.

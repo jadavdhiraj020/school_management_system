@@ -1,0 +1,156 @@
+{
+  "generated_at": "2026-02-24T15:40:00+05:30",
+  "project_root": "c:\\Users\\jadav\\Coding\\DJANGO\\school_management_system",
+
+  "backend_url_patterns": {
+    "template_based": [
+      {"prefix": "accounts/", "include": "accounts.urls", "patterns": ["register/", "login/", "logout/"]},
+      {"prefix": "attendance/", "include": "attendance.urls", "patterns": ["", "create/", "update/<uuid:pk>/", "report/"]},
+      {"prefix": "students/", "include": "students.urls", "patterns": ["home/", "", "<uuid:pk>/", "create/", "<uuid:pk>/update/", "<uuid:pk>/delete/"]},
+      {"prefix": "teachers/", "include": "teachers.urls", "patterns": ["", "add/", "<uuid:pk>/", "<uuid:pk>/update/", "<uuid:pk>/delete/"]},
+      {"prefix": "classes/", "include": "school_class.urls", "patterns": ["", "create/", "<uuid:pk>/", "<uuid:pk>/update/", "<uuid:pk>/delete/"]},
+      {"prefix": "subjects/", "include": "subjects.urls", "patterns": ["", "<uuid:pk>/", "create/", "<uuid:pk>/update/", "<uuid:pk>/delete/"]},
+      {"prefix": "timetables/", "include": "time_tables.urls", "patterns": ["", "add/", "<uuid:pk>/", "<uuid:pk>/edit/", "<uuid:pk>/delete/", "timeslots/", "timeslots/add/", "timeslots/<uuid:pk>/", "timeslots/<uuid:pk>/edit/", "timeslots/<uuid:pk>/delete/", "generate/", "download/"]}
+    ],
+    "api_based": [
+      {"prefix": "api/auth/", "include": "accounts.api_urls", "endpoints": ["login/", "refresh/"]},
+      {"prefix": "api/users/", "include": "accounts.api_users_urls", "endpoints": ["(DefaultRouter: UserViewSet)", "me/"]},
+      {"prefix": "api/academics/", "include": "academics.urls", "endpoints": ["schools/", "academic-years/", "classes/", "sections/", "subjects/", "class-teacher-subjects/"]},
+      {"prefix": "api/students/", "include": "students.api_urls", "endpoints": ["profiles/", "parents/"]},
+      {"prefix": "api/teachers/", "include": "teachers.api_urls", "endpoints": ["profiles/"]},
+      {"prefix": "api/attendance/", "include": "attendance.api_urls", "endpoints": ["records/"]},
+      {"prefix": "api/exams/", "include": "exams.urls", "endpoints": ["exams/", "results/"]},
+      {"prefix": "api/fees/", "include": "fees.urls", "endpoints": ["structures/", "payments/"]},
+      {"prefix": "api/assignments/", "include": "assignments.urls", "endpoints": ["assignments/", "submissions/"]},
+      {"prefix": "api/notifications/", "include": "notifications.urls", "endpoints": ["alerts/"]},
+      {"prefix": "api/timetables/", "include": "time_tables.api_urls", "endpoints": ["slots/", "schedules/"]}
+    ]
+  },
+
+  "backend_viewsets_and_apiviews": [
+    {"app": "accounts", "view": "UserViewSet", "type": "ModelViewSet", "router": "api/users/", "has_custom_actions": ["me"]},
+    {"app": "academics", "views": ["SchoolViewSet", "AcademicYearViewSet", "ClassViewSet", "SectionViewSet", "SubjectViewSet", "ClassTeacherSubjectViewSet"], "type": "ModelViewSet", "router": "api/academics/"},
+    {"app": "students", "views": ["StudentViewSet", "ParentViewSet"], "type": "ModelViewSet", "router": "api/students/"},
+    {"app": "teachers", "views": ["TeacherViewSet"], "type": "ModelViewSet", "router": "api/teachers/"},
+    {"app": "attendance", "views": ["AttendanceViewSet"], "type": "ModelViewSet", "router": "api/attendance/"},
+    {"app": "exams", "views": ["ExamViewSet", "ExamResultViewSet"], "type": "ModelViewSet", "router": "api/exams/"},
+    {"app": "fees", "views": ["FeeStructureViewSet", "FeePaymentViewSet"], "type": "ModelViewSet", "router": "api/fees/"},
+    {"app": "assignments", "views": ["AssignmentViewSet", "SubmissionViewSet"], "type": "ModelViewSet", "router": "api/assignments/"},
+    {"app": "notifications", "views": ["NotificationViewSet"], "type": "ModelViewSet", "router": "api/notifications/"},
+    {"app": "time_tables", "views": ["TimeSlotViewSet", "TimetableViewSet"], "type": "ModelViewSet", "router": "api/timetables/"}
+  ],
+
+  "template_based_views": [
+    {"app": "accounts", "views": ["RegisterView", "LoginView", "LogoutView"], "templates": ["accounts/register.html", "accounts/login.html", "accounts/logout.html"], "has_business_logic": true, "logic_summary": "User registration with role-based group assignment, session-based login"},
+    {"app": "students", "views": ["StudentListView", "StudentDetailView", "StudentCreateView", "StudentUpdateView", "StudentDeleteView", "home"], "templates": ["students/student_list.html", "students/student_detail.html", "students/student_form.html", "students/student_confirm_delete.html", "home.html"], "has_business_logic": false},
+    {"app": "teachers", "views": ["TeacherListView", "TeacherCreateView", "TeacherDetailView", "TeacherUpdateView", "TeacherDeleteView"], "templates": ["teachers/teacher_list.html", "teachers/teacher_form.html", "teachers/teacher_detail.html", "teachers/teacher_confirm_delete.html"], "has_business_logic": false},
+    {"app": "attendance", "views": ["AttendanceListView", "AttendanceCreateView", "AttendanceReportPDFView", "AttendanceUpdateView"], "templates": ["attendance/attendance_list.html", "attendance/?"], "has_business_logic": true, "logic_summary": "PDF report generation via ReportLab"},
+    {"app": "school_class", "views": ["ClassListView", "ClassCreateView", "ClassDetailView", "ClassUpdateView", "ClassDeleteView"], "templates": ["class/class_list.html", "class/class_detail.html", "class/class_form.html", "class/class_confirm_delete.html"], "has_business_logic": false},
+    {"app": "subjects", "views": ["SubjectListView", "SubjectDetailView", "SubjectCreateView", "SubjectUpdateView", "SubjectDeleteView"], "templates": ["subjects/subject_list.html", "subjects/subject_detail.html", "subjects/subject_form.html", "subjects/subject_confirm_delete.html"], "has_business_logic": true, "logic_summary": "save_related() creates ClassTeacherSubject mappings for classes and teachers"},
+    {"app": "time_tables", "views": ["TimetableListView", "TimetableCreateView", "TimetableDetailView", "TimetableUpdateView", "TimetableDeleteView", "TimeSlotListView", "TimeSlotCreateView", "TimeSlotDetailView", "TimeSlotUpdateView", "TimeSlotDeleteView", "TimetableGenerateView", "TimetableDownloadView"], "templates": ["time_tables/timetable_list.html", "time_tables/timetable_detail.html", "time_tables/timetable_form.html", "time_tables/timetable_confirm_delete.html", "time_tables/timetable_generate.html", "time_slot/*"], "has_business_logic": true, "logic_summary": "OR-Tools CP-SAT timetable generation + PDF download via ReportLab"}
+  ],
+
+  "int_pk_patterns": {
+    "found": false,
+    "note": "All URL patterns already use <uuid:pk>. No <int:pk> or [0-9]+ patterns detected."
+  },
+
+  "as_widget_usage": {
+    "found": true,
+    "files": ["students/templatetags/custom_filters.py"],
+    "error_in_logs": true,
+    "errors": ["AttributeError: 'str' object has no attribute 'as_widget' — appears 4 times in debug.log"],
+    "note": "The custom_filters.py has a hasattr guard but errors still logged. Will be removed with templates."
+  },
+
+  "ortools_usage": {
+    "found": true,
+    "files": ["time_tables/views.py"],
+    "uuid_mapping": {
+      "exists": true,
+      "implementation": "teacher_uuid_to_int / teacher_int_to_uuid dicts map teacher UUIDs to consecutive integers",
+      "issue": "cls.id.int % 10000 used for dummy teacher IDs — can collide. subject_id uses raw UUID (0 for dummy) which is NOT passed to OR-Tools solver directly but stored as metadata.",
+      "solver_variables": "decision_vars and teacher_vars use integer indices correctly",
+      "status": "MOSTLY_SAFE_BUT_FRAGILE"
+    },
+    "migration_needed": "Move TimetableGenerateView logic to an API endpoint (currently template-based)"
+  },
+
+  "session_auth_mixing": {
+    "found": false,
+    "note": "DRF REST_FRAMEWORK.DEFAULT_AUTHENTICATION_CLASSES only contains JWTAuthentication. No SessionAuthentication in API endpoints. Template views use Django's session auth naturally."
+  },
+
+  "frontend_page_mapping": [
+    {"component": "Login.tsx", "route": "/login", "api_endpoints": [{"method": "POST", "path": "/api/auth/login/", "exists": true}, {"method": "GET", "path": "/api/users/me/", "exists": true}], "status": "WORKING"},
+    {"component": "AdminDashboard.tsx", "route": "/dashboard", "api_endpoints": [{"method": "GET", "path": "/api/students/profiles/", "exists": true}, {"method": "GET", "path": "/api/teachers/profiles/", "exists": true}, {"method": "GET", "path": "/api/academics/classes/", "exists": true}, {"method": "GET", "path": "/api/fees/payments/", "exists": true}, {"method": "GET", "path": "/api/attendance/records/", "exists": true}], "status": "WORKING_WITH_ISSUES", "notes": "Uses Promise.all with .catch; no dedicated /api/dashboard/ endpoint; revenue chart uses synthetic data"},
+    {"component": "TeacherDashboard.tsx", "route": "/dashboard", "api_endpoints": [], "status": "NEEDS_AUDIT"},
+    {"component": "StudentDashboard.tsx", "route": "/dashboard", "api_endpoints": [], "status": "NEEDS_AUDIT"},
+    {"component": "ParentDashboard.tsx", "route": "/dashboard", "api_endpoints": [], "status": "NEEDS_AUDIT"},
+    {"component": "SuperAdminDashboard.tsx", "route": "/dashboard", "api_endpoints": [], "status": "NEEDS_AUDIT"},
+    {"component": "StudentList.tsx", "route": "/students", "api_endpoints": [{"method": "GET", "path": "/api/students/profiles/", "exists": true}], "status": "WORKING", "notes": "Already uses real API with defensive rendering"},
+    {"component": "TeacherList.tsx", "route": "/teachers", "api_endpoints": [{"method": "GET", "path": "/api/teachers/profiles/", "exists": true}], "status": "NEEDS_AUDIT"},
+    {"component": "AttendancePage.tsx", "route": "/attendance", "api_endpoints": [{"method": "GET", "path": "/api/attendance/records/", "exists": true}], "status": "NEEDS_AUDIT"},
+    {"component": "FeesPage.tsx", "route": "/fees", "api_endpoints": [{"method": "GET", "path": "/api/fees/structures/", "exists": true}, {"method": "GET", "path": "/api/fees/payments/", "exists": true}], "status": "NEEDS_AUDIT"},
+    {"component": "ExamsPage.tsx", "route": "/exams", "api_endpoints": [{"method": "GET", "path": "/api/exams/exams/", "exists": true}, {"method": "GET", "path": "/api/exams/results/", "exists": true}], "status": "NEEDS_AUDIT"},
+    {"component": "TimetablePage.tsx", "route": "/timetable", "api_endpoints": [{"method": "GET", "path": "/api/timetables/schedules/", "exists": true}, {"method": "GET", "path": "/api/timetables/slots/", "exists": true}], "status": "NEEDS_AUDIT", "notes": "No API endpoint for timetable generation (only template-based view)"},
+    {"component": "ClassManagement.tsx", "route": "/classes", "api_endpoints": [{"method": "GET", "path": "/api/academics/classes/", "exists": true}, {"method": "GET", "path": "/api/academics/subjects/", "exists": true}], "status": "NEEDS_AUDIT"},
+    {"component": "LibraryPage.tsx", "route": "/library", "api_endpoints": [], "status": "NO_BACKEND", "notes": "No library app/model exists in backend"},
+    {"component": "SettingsPage.tsx", "route": "/settings", "api_endpoints": [], "status": "NEEDS_AUDIT"},
+    {"component": "ReportsPage.tsx", "route": "/reports", "api_endpoints": [], "status": "NEEDS_AUDIT"}
+  ],
+
+  "missing_api_endpoints": [
+    {"path": "/api/dashboard/", "needed_by": "All dashboard pages", "priority": "MEDIUM", "note": "Currently frontend aggregates from multiple endpoints"},
+    {"path": "/api/timetables/generate/", "needed_by": "TimetablePage.tsx", "priority": "HIGH", "note": "OR-Tools generation only exists as template view"},
+    {"path": "/api/timetables/download/", "needed_by": "TimetablePage.tsx", "priority": "MEDIUM", "note": "PDF download only exists as template view"},
+    {"path": "/api/library/", "needed_by": "LibraryPage.tsx", "priority": "LOW", "note": "No library model/app exists at all"}
+  ],
+
+  "type_mismatches": [
+    {"frontend_field": "User.name", "backend_field": "first_name + last_name (separate)", "fix": "Add computed 'name' field to UserSerializer or adjust frontend"},
+    {"frontend_field": "User.avatar", "backend_field": "profile_picture", "fix": "Rename or alias in serializer"},
+    {"frontend_field": "User.schoolId", "backend_field": "NOT_EXISTS", "fix": "Add school FK to CustomUser or resolve via profile"},
+    {"frontend_field": "UserRole values (lowercase)", "backend_field": "ROLE_CHOICES values (UPPERCASE)", "fix": "Either normalize in serializer or frontend. Currently AuthContext does user.role.toLowerCase()"},
+    {"frontend_field": "Student.name/rollNumber/className etc.", "backend_field": "user.first_name/admission_number/class_ref.name", "fix": "Frontend already adapted with defensive rendering in StudentList.tsx"}
+  ],
+
+  "mockdata_status": {
+    "file": "src/data/mockData.ts",
+    "active_imports": 0,
+    "note": "mockData.ts exists (125 lines) with hardcoded data but is NOT imported by any .tsx page file. Can be safely deleted.",
+    "menuConfig": "src/data/menuConfig.ts — still used for sidebar navigation"
+  },
+
+  "cors_status": {
+    "middleware_position": 2,
+    "allowed_origins": ["http://localhost:3000", "http://127.0.0.1:3000", "http://localhost:5173", "http://localhost:8080"],
+    "allow_credentials": true,
+    "note": "CORS_ALLOW_ALL_ORIGINS not set. May need to add http://127.0.0.1:5173 and http://127.0.0.1:8080."
+  },
+
+  "dependency_status": {
+    "backend": {
+      "requirements_txt": true,
+      "key_packages": {
+        "django": "5.2.11",
+        "djangorestframework": "3.16.1 (listed but garbled in file)",
+        "djangorestframework-simplejwt": "5.5.1 (listed but garbled)",
+        "django-cors-headers": "4.9.0",
+        "django-filter": "25.2",
+        "python-dotenv": "1.0.1",
+        "ortools": "9.11.4210"
+      },
+      "issues": ["requirements.txt appears to have encoding issues — columns garbled/merged", "faker NOT in requirements.txt (needed for seed_data command)"]
+    },
+    "frontend": {
+      "package_json": true,
+      "key_packages_present": ["axios", "react-router-dom", "@tanstack/react-query", "sonner", "zod", "react-hook-form"]
+    }
+  },
+
+  "forms_files": {
+    "files": ["accounts/forms.py", "students/forms.py", "teachers/forms.py", "school_class/forms.py", "subjects/forms.py", "time_tables/forms.py"],
+    "note": "All forms are used exclusively by template views. Can be removed/archived after template removal."
+  }
+}
