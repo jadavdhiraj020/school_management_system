@@ -1,0 +1,1900 @@
+INFO 2026-02-24 12:34:51,614 autoreload 2884 19984 Watching for file changes with StatReloader
+WARNING 2026-02-24 12:35:43,661 middleware 2884 12024 API Warning 404: {'method': 'POST', 'path': '/api/accounts/auth/login/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 135.68}
+WARNING 2026-02-24 12:35:43,668 log 2884 12024 Not Found: /api/accounts/auth/login/
+WARNING 2026-02-24 12:35:43,671 log 2884 12024 "POST /api/accounts/auth/login/ HTTP/1.1" 404 8427
+WARNING 2026-02-24 12:36:02,848 middleware 2884 22164 API Warning 404: {'method': 'POST', 'path': '/api/accounts/auth/login/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 3.59}
+WARNING 2026-02-24 12:36:02,848 log 2884 22164 Not Found: /api/accounts/auth/login/
+WARNING 2026-02-24 12:36:02,849 log 2884 22164 "POST /api/accounts/auth/login/ HTTP/1.1" 404 8427
+WARNING 2026-02-24 12:36:45,823 middleware 2884 13868 API Warning 400: {'method': 'POST', 'path': '/api/auth/login/', 'status_code': 400, 'user': 'anonymous', 'duration_ms': 104.05}
+WARNING 2026-02-24 12:36:45,825 log 2884 13868 Bad Request: /api/auth/login/
+WARNING 2026-02-24 12:36:45,825 log 2884 13868 "POST /api/auth/login/ HTTP/1.1" 400 94
+WARNING 2026-02-24 12:37:27,205 middleware 2884 4248 API Warning 400: {'method': 'POST', 'path': '/api/auth/login/', 'status_code': 400, 'user': 'anonymous', 'duration_ms': 4.2}
+WARNING 2026-02-24 12:37:27,206 log 2884 4248 Bad Request: /api/auth/login/
+WARNING 2026-02-24 12:37:27,207 log 2884 4248 "POST /api/auth/login/ HTTP/1.1" 400 94
+INFO 2026-02-24 12:38:38,365 autoreload 2884 19984 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\school_management\settings.py changed, reloading.
+INFO 2026-02-24 12:38:40,345 autoreload 21568 3180 Watching for file changes with StatReloader
+WARNING 2026-02-24 12:38:55,525 middleware 21568 18972 API Warning 400: {'method': 'POST', 'path': '/api/auth/login/', 'status_code': 400, 'user': 'anonymous', 'duration_ms': 4.79}
+WARNING 2026-02-24 12:38:55,527 log 21568 18972 Bad Request: /api/auth/login/
+WARNING 2026-02-24 12:38:55,528 log 21568 18972 "POST /api/auth/login/ HTTP/1.1" 400 94
+INFO 2026-02-24 12:39:45,051 middleware 21568 18492 API Request: {'method': 'POST', 'path': '/api/auth/login/', 'status_code': 200, 'user': 'anonymous', 'duration_ms': 1088.5}
+INFO 2026-02-24 12:39:45,052 log 21568 18492 "POST /api/auth/login/ HTTP/1.1" 200 626
+WARNING 2026-02-24 12:39:45,056 middleware 21568 22016 API Warning 400: {'method': 'POST', 'path': '/api/auth/refresh/', 'status_code': 400, 'user': 'anonymous', 'duration_ms': 0.9}
+WARNING 2026-02-24 12:39:45,056 log 21568 22016 Bad Request: /api/auth/refresh/
+WARNING 2026-02-24 12:39:45,057 log 21568 22016 "POST /api/auth/refresh/ HTTP/1.1" 400 97
+WARNING 2026-02-24 12:39:45,633 middleware 21568 2764 API Warning 401: {'method': 'POST', 'path': '/api/auth/login/', 'status_code': 401, 'user': 'anonymous', 'duration_ms': 574.05}
+WARNING 2026-02-24 12:39:45,634 log 21568 2764 Unauthorized: /api/auth/login/
+WARNING 2026-02-24 12:39:45,634 log 21568 2764 "POST /api/auth/login/ HTTP/1.1" 401 90
+WARNING 2026-02-24 12:39:45,646 middleware 21568 21828 API Warning 404: {'method': 'GET', 'path': '/api/students/students/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 8.87}
+WARNING 2026-02-24 12:39:45,648 log 21568 21828 Not Found: /api/students/students/
+WARNING 2026-02-24 12:39:45,649 log 21568 21828 "GET /api/students/students/ HTTP/1.1" 404 12150
+WARNING 2026-02-24 12:39:45,657 middleware 21568 14876 API Warning 404: {'method': 'GET', 'path': '/api/teachers/teachers/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 4.27}
+WARNING 2026-02-24 12:39:45,658 log 21568 14876 Not Found: /api/teachers/teachers/
+WARNING 2026-02-24 12:39:45,659 log 21568 14876 "GET /api/teachers/teachers/ HTTP/1.1" 404 10580
+WARNING 2026-02-24 12:39:45,663 middleware 21568 10756 API Warning 401: {'method': 'GET', 'path': '/api/academics/classes/', 'status_code': 401, 'user': 'anonymous', 'duration_ms': 1.15}
+WARNING 2026-02-24 12:39:45,663 log 21568 10756 Unauthorized: /api/academics/classes/
+WARNING 2026-02-24 12:39:45,664 log 21568 10756 "GET /api/academics/classes/ HTTP/1.1" 401 198
+WARNING 2026-02-24 12:39:45,669 middleware 21568 21612 API Warning 401: {'method': 'GET', 'path': '/api/attendance/', 'status_code': 401, 'user': 'anonymous', 'duration_ms': 0.78}
+WARNING 2026-02-24 12:39:45,669 log 21568 21612 Unauthorized: /api/attendance/
+WARNING 2026-02-24 12:39:45,670 log 21568 21612 "GET /api/attendance/ HTTP/1.1" 401 198
+WARNING 2026-02-24 12:39:45,674 middleware 21568 4380 API Warning 401: {'method': 'GET', 'path': '/api/exams/exams/', 'status_code': 401, 'user': 'anonymous', 'duration_ms': 0.67}
+WARNING 2026-02-24 12:39:45,674 log 21568 4380 Unauthorized: /api/exams/exams/
+WARNING 2026-02-24 12:39:45,675 log 21568 4380 "GET /api/exams/exams/ HTTP/1.1" 401 198
+WARNING 2026-02-24 12:39:45,679 middleware 21568 22048 API Warning 401: {'method': 'GET', 'path': '/api/fees/payments/', 'status_code': 401, 'user': 'anonymous', 'duration_ms': 0.83}
+WARNING 2026-02-24 12:39:45,679 log 21568 22048 Unauthorized: /api/fees/payments/
+WARNING 2026-02-24 12:39:45,679 log 21568 22048 "GET /api/fees/payments/ HTTP/1.1" 401 198
+WARNING 2026-02-24 12:39:45,690 middleware 21568 14608 API Warning 404: {'method': 'GET', 'path': '/api/students/students/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 6.37}
+WARNING 2026-02-24 12:39:45,690 log 21568 14608 Not Found: /api/students/students/
+WARNING 2026-02-24 12:39:45,691 log 21568 14608 "GET /api/students/students/ HTTP/1.1" 404 12150
+INFO 2026-02-24 12:40:58,086 middleware 21568 17116 API Request: {'method': 'POST', 'path': '/api/auth/login/', 'status_code': 200, 'user': 'anonymous', 'duration_ms': 673.59}
+INFO 2026-02-24 12:40:58,088 log 21568 17116 "POST /api/auth/login/ HTTP/1.1" 200 626
+WARNING 2026-02-24 12:40:58,094 middleware 21568 7716 API Warning 400: {'method': 'POST', 'path': '/api/auth/refresh/', 'status_code': 400, 'user': 'anonymous', 'duration_ms': 0.94}
+WARNING 2026-02-24 12:40:58,095 log 21568 7716 Bad Request: /api/auth/refresh/
+WARNING 2026-02-24 12:40:58,095 log 21568 7716 "POST /api/auth/refresh/ HTTP/1.1" 400 97
+WARNING 2026-02-24 12:40:58,692 middleware 21568 9260 API Warning 401: {'method': 'POST', 'path': '/api/auth/login/', 'status_code': 401, 'user': 'anonymous', 'duration_ms': 594.03}
+WARNING 2026-02-24 12:40:58,693 log 21568 9260 Unauthorized: /api/auth/login/
+WARNING 2026-02-24 12:40:58,693 log 21568 9260 "POST /api/auth/login/ HTTP/1.1" 401 90
+WARNING 2026-02-24 12:40:58,713 middleware 21568 19188 API Warning 404: {'method': 'GET', 'path': '/api/students/students/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 9.75}
+WARNING 2026-02-24 12:40:58,713 log 21568 19188 Not Found: /api/students/students/
+WARNING 2026-02-24 12:40:58,714 log 21568 19188 "GET /api/students/students/ HTTP/1.1" 404 12150
+WARNING 2026-02-24 12:40:58,720 middleware 21568 8780 API Warning 404: {'method': 'GET', 'path': '/api/teachers/teachers/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 2.96}
+WARNING 2026-02-24 12:40:58,721 log 21568 8780 Not Found: /api/teachers/teachers/
+WARNING 2026-02-24 12:40:58,721 log 21568 8780 "GET /api/teachers/teachers/ HTTP/1.1" 404 10580
+WARNING 2026-02-24 12:40:58,726 middleware 21568 1712 API Warning 401: {'method': 'GET', 'path': '/api/academics/classes/', 'status_code': 401, 'user': 'anonymous', 'duration_ms': 1.2}
+WARNING 2026-02-24 12:40:58,727 log 21568 1712 Unauthorized: /api/academics/classes/
+WARNING 2026-02-24 12:40:58,727 log 21568 1712 "GET /api/academics/classes/ HTTP/1.1" 401 198
+WARNING 2026-02-24 12:40:58,731 middleware 21568 17052 API Warning 401: {'method': 'GET', 'path': '/api/attendance/', 'status_code': 401, 'user': 'anonymous', 'duration_ms': 0.61}
+WARNING 2026-02-24 12:40:58,732 log 21568 17052 Unauthorized: /api/attendance/
+WARNING 2026-02-24 12:40:58,733 log 21568 17052 "GET /api/attendance/ HTTP/1.1" 401 198
+WARNING 2026-02-24 12:40:58,738 middleware 21568 9344 API Warning 401: {'method': 'GET', 'path': '/api/exams/exams/', 'status_code': 401, 'user': 'anonymous', 'duration_ms': 1.09}
+WARNING 2026-02-24 12:40:58,739 log 21568 9344 Unauthorized: /api/exams/exams/
+WARNING 2026-02-24 12:40:58,739 log 21568 9344 "GET /api/exams/exams/ HTTP/1.1" 401 198
+WARNING 2026-02-24 12:40:58,743 middleware 21568 3220 API Warning 401: {'method': 'GET', 'path': '/api/fees/payments/', 'status_code': 401, 'user': 'anonymous', 'duration_ms': 0.98}
+WARNING 2026-02-24 12:40:58,744 log 21568 3220 Unauthorized: /api/fees/payments/
+WARNING 2026-02-24 12:40:58,745 log 21568 3220 "GET /api/fees/payments/ HTTP/1.1" 401 198
+WARNING 2026-02-24 12:40:58,754 middleware 21568 8340 API Warning 404: {'method': 'GET', 'path': '/api/students/students/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 6.03}
+WARNING 2026-02-24 12:40:58,754 log 21568 8340 Not Found: /api/students/students/
+WARNING 2026-02-24 12:40:58,755 log 21568 8340 "GET /api/students/students/ HTTP/1.1" 404 12150
+INFO 2026-02-24 12:41:41,397 middleware 21568 2640 API Request: {'method': 'POST', 'path': '/api/auth/login/', 'status_code': 200, 'user': 'anonymous', 'duration_ms': 515.07}
+INFO 2026-02-24 12:41:41,398 log 21568 2640 "POST /api/auth/login/ HTTP/1.1" 200 626
+INFO 2026-02-24 12:59:50,798 middleware 21568 22456 API Request: {'method': 'POST', 'path': '/api/auth/login/', 'status_code': 200, 'user': 'anonymous', 'duration_ms': 692.97}
+INFO 2026-02-24 12:59:50,805 log 21568 22456 "POST /api/auth/login/ HTTP/1.1" 200 626
+INFO 2026-02-24 13:00:46,852 middleware 21568 15028 API Request: {'method': 'POST', 'path': '/api/auth/login/', 'status_code': 200, 'user': 'anonymous', 'duration_ms': 627.43}
+INFO 2026-02-24 13:00:46,854 log 21568 15028 "POST /api/auth/login/ HTTP/1.1" 200 626
+INFO 2026-02-24 13:00:46,898 middleware 21568 16012 API Request: {'method': 'POST', 'path': '/api/auth/refresh/', 'status_code': 200, 'user': 'anonymous', 'duration_ms': 38.34}
+INFO 2026-02-24 13:00:46,899 log 21568 16012 "POST /api/auth/refresh/ HTTP/1.1" 200 626
+WARNING 2026-02-24 13:00:47,442 middleware 21568 12436 API Warning 401: {'method': 'POST', 'path': '/api/auth/login/', 'status_code': 401, 'user': 'anonymous', 'duration_ms': 539.15}
+WARNING 2026-02-24 13:00:47,442 log 21568 12436 Unauthorized: /api/auth/login/
+WARNING 2026-02-24 13:00:47,442 log 21568 12436 "POST /api/auth/login/ HTTP/1.1" 401 90
+WARNING 2026-02-24 13:00:47,467 middleware 21568 18024 API Warning 404: {'method': 'GET', 'path': '/api/students/students/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 18.76}
+WARNING 2026-02-24 13:00:47,468 log 21568 18024 Not Found: /api/students/students/
+WARNING 2026-02-24 13:00:47,468 log 21568 18024 "GET /api/students/students/ HTTP/1.1" 404 12150
+WARNING 2026-02-24 13:00:47,477 middleware 21568 11952 API Warning 404: {'method': 'GET', 'path': '/api/teachers/teachers/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 6.29}
+WARNING 2026-02-24 13:00:47,478 log 21568 11952 Not Found: /api/teachers/teachers/
+WARNING 2026-02-24 13:00:47,478 log 21568 11952 "GET /api/teachers/teachers/ HTTP/1.1" 404 10580
+INFO 2026-02-24 13:00:47,628 middleware 21568 11360 API Request: {'method': 'GET', 'path': '/api/academics/classes/', 'status_code': 200, 'user': 'superadmin7785', 'duration_ms': 147.36}
+INFO 2026-02-24 13:00:47,628 log 21568 11360 "GET /api/academics/classes/ HTTP/1.1" 200 2486
+INFO 2026-02-24 13:00:47,712 middleware 21568 6568 API Request: {'method': 'GET', 'path': '/api/attendance/', 'status_code': 200, 'user': 'superadmin7785', 'duration_ms': 81.6}
+INFO 2026-02-24 13:00:47,713 log 21568 6568 "GET /api/attendance/ HTTP/1.1" 200 103
+INFO 2026-02-24 13:00:47,751 middleware 21568 22380 API Request: {'method': 'GET', 'path': '/api/exams/exams/', 'status_code': 200, 'user': 'superadmin7785', 'duration_ms': 34.19}
+INFO 2026-02-24 13:00:47,751 log 21568 22380 "GET /api/exams/exams/ HTTP/1.1" 200 8373
+INFO 2026-02-24 13:00:47,800 middleware 21568 13924 API Request: {'method': 'GET', 'path': '/api/fees/payments/', 'status_code': 200, 'user': 'superadmin7785', 'duration_ms': 45.67}
+INFO 2026-02-24 13:00:47,801 log 21568 13924 "GET /api/fees/payments/ HTTP/1.1" 200 9561
+WARNING 2026-02-24 13:00:47,813 middleware 21568 15772 API Warning 404: {'method': 'GET', 'path': '/api/students/students/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 10.01}
+WARNING 2026-02-24 13:00:47,814 log 21568 15772 Not Found: /api/students/students/
+WARNING 2026-02-24 13:00:47,815 log 21568 15772 "GET /api/students/students/ HTTP/1.1" 404 12150
+INFO 2026-02-24 13:08:15,258 autoreload 18100 380 Watching for file changes with StatReloader
+WARNING 2026-02-24 13:09:17,645 log 21568 19072 Not Found: /
+WARNING 2026-02-24 13:09:17,650 log 21568 19072 "GET / HTTP/1.1" 404 4961
+WARNING 2026-02-24 13:09:18,064 log 21568 19072 Not Found: /favicon.ico
+WARNING 2026-02-24 13:09:18,064 log 21568 19072 "GET /favicon.ico HTTP/1.1" 404 5012
+INFO 2026-02-24 13:09:24,043 log 21568 19072 "GET /admin HTTP/1.1" 301 0
+INFO 2026-02-24 13:09:24,179 log 21568 19072 "GET /admin/ HTTP/1.1" 302 0
+INFO 2026-02-24 13:09:24,502 log 21568 19072 "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4084
+INFO 2026-02-24 13:09:24,755 log 21568 12692 "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 3538
+INFO 2026-02-24 13:09:24,756 log 21568 13656 "GET /static/admin/css/login.css HTTP/1.1" 200 951
+INFO 2026-02-24 13:09:24,757 log 21568 19072 "GET /static/admin/css/base.css HTTP/1.1" 200 23100
+INFO 2026-02-24 13:09:24,760 log 21568 19356 "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2810
+INFO 2026-02-24 13:09:24,774 log 21568 15024 "GET /static/admin/css/responsive.css HTTP/1.1" 200 16273
+INFO 2026-02-24 13:09:24,802 log 21568 21600 "GET /static/admin/js/theme.js HTTP/1.1" 200 1653
+INFO 2026-02-24 13:09:24,805 log 21568 15024 "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+INFO 2026-02-24 13:10:34,452 log 21568 2684 "OPTIONS /api/accounts/auth/login/ HTTP/1.1" 200 0
+INFO 2026-02-24 13:11:28,280 log 21568 15024 "POST /admin/login/?next=/admin/ HTTP/1.1" 200 4269
+INFO 2026-02-24 13:12:42,181 log 21568 2684 "OPTIONS /api/accounts/auth/login/ HTTP/1.1" 200 0
+INFO 2026-02-24 13:12:49,894 log 21568 2684 "OPTIONS /api/accounts/auth/login/ HTTP/1.1" 200 0
+INFO 2026-02-24 13:12:58,864 log 21568 15024 "POST /admin/login/?next=/admin/ HTTP/1.1" 302 0
+INFO 2026-02-24 13:12:58,996 log 21568 15024 "GET /admin/ HTTP/1.1" 200 22807
+INFO 2026-02-24 13:12:59,052 log 21568 15024 "GET /static/admin/css/dashboard.css HTTP/1.1" 200 441
+INFO 2026-02-24 13:12:59,301 log 21568 21600 "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 200 978
+INFO 2026-02-24 13:12:59,302 log 21568 15024 "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 200 593
+INFO 2026-02-24 13:13:07,620 log 21568 2684 "OPTIONS /api/accounts/auth/login/ HTTP/1.1" 200 0
+INFO 2026-02-24 13:14:17,810 basehttp 21568 15024 - Broken pipe from ('127.0.0.1', 65040)
+INFO 2026-02-24 13:14:17,812 log 21568 21600 "GET /admin/students/student/ HTTP/1.1" 200 61570
+INFO 2026-02-24 13:14:18,033 log 21568 21600 "GET /static/admin/css/changelists.css HTTP/1.1" 200 7498
+INFO 2026-02-24 13:14:18,078 log 21568 19072 "GET /static/admin/js/jquery.init.js HTTP/1.1" 200 347
+INFO 2026-02-24 13:14:18,100 log 21568 12692 "GET /static/admin/js/core.js HTTP/1.1" 200 6208
+INFO 2026-02-24 13:14:18,108 log 21568 21600 "GET /static/admin/js/actions.js HTTP/1.1" 200 8076
+INFO 2026-02-24 13:14:18,116 log 21568 10360 "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 200 9777
+INFO 2026-02-24 13:14:18,131 log 21568 19356 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-24 13:14:18,168 log 21568 12692 "GET /static/admin/js/prepopulate.js HTTP/1.1" 200 1531
+INFO 2026-02-24 13:14:18,169 log 21568 19072 "GET /static/admin/js/urlify.js HTTP/1.1" 200 7887
+INFO 2026-02-24 13:14:18,174 log 21568 10360 "GET /static/admin/img/search.svg HTTP/1.1" 200 607
+INFO 2026-02-24 13:14:18,182 log 21568 19356 "GET /static/admin/img/icon-no.svg HTTP/1.1" 200 645
+INFO 2026-02-24 13:14:18,187 log 21568 13656 "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 200 285314
+INFO 2026-02-24 13:14:18,297 log 21568 21600 "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 200 325171
+INFO 2026-02-24 13:14:18,393 log 21568 21600 "GET /static/admin/js/filters.js HTTP/1.1" 200 978
+INFO 2026-02-24 13:14:18,451 log 21568 13656 "GET /static/admin/img/icon-viewlink.svg HTTP/1.1" 200 928
+INFO 2026-02-24 13:14:18,452 log 21568 21600 "GET /static/admin/img/tooltag-add.svg HTTP/1.1" 200 593
+INFO 2026-02-24 13:14:27,259 log 21568 21600 "GET /admin/students/student/?o=6 HTTP/1.1" 200 63382
+INFO 2026-02-24 13:14:27,325 log 21568 21600 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-24 13:14:27,434 log 21568 21600 "GET /static/admin/img/sorting-icons.svg HTTP/1.1" 200 1761
+INFO 2026-02-24 13:14:30,666 log 21568 21600 "GET /admin/students/student/?o=2.6 HTTP/1.1" 200 63916
+INFO 2026-02-24 13:14:30,713 log 21568 21600 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-24 13:15:32,209 log 21568 21600 "GET /admin/students/student/?q=ADM55035&o=2.6 HTTP/1.1" 200 28737
+INFO 2026-02-24 13:15:32,279 log 21568 21600 "GET /static/admin/css/base.css HTTP/1.1" 304 0
+INFO 2026-02-24 13:15:32,281 log 21568 13656 "GET /static/admin/css/dark_mode.css HTTP/1.1" 304 0
+INFO 2026-02-24 13:15:32,282 log 21568 19356 "GET /static/admin/js/theme.js HTTP/1.1" 304 0
+INFO 2026-02-24 13:15:32,284 log 21568 10360 "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 304 0
+INFO 2026-02-24 13:15:32,284 log 21568 12692 "GET /static/admin/css/responsive.css HTTP/1.1" 304 0
+INFO 2026-02-24 13:15:32,301 log 21568 19072 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-24 13:15:32,464 log 21568 19072 "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 304 0
+INFO 2026-02-24 13:15:46,358 log 21568 19072 "GET /admin/students/student/001527a4-97fa-48ae-bf0e-1501d6db5ef7/change/?_changelist_filters=q%3DADM55035%26o%3D2.6 HTTP/1.1" 200 55558
+INFO 2026-02-24 13:15:46,436 log 21568 10360 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-24 13:15:46,443 log 21568 19072 "GET /static/admin/css/forms.css HTTP/1.1" 200 8817
+INFO 2026-02-24 13:15:46,485 log 21568 13656 "GET /static/admin/js/prepopulate_init.js HTTP/1.1" 200 586
+INFO 2026-02-24 13:15:46,489 log 21568 12692 "GET /static/admin/js/calendar.js HTTP/1.1" 200 9159
+INFO 2026-02-24 13:15:46,497 log 21568 19356 "GET /static/admin/js/admin/DateTimeShortcuts.js HTTP/1.1" 200 19698
+INFO 2026-02-24 13:15:46,583 log 21568 19356 "GET /static/admin/css/widgets.css HTTP/1.1" 200 11811
+INFO 2026-02-24 13:15:46,606 log 21568 12692 "GET /static/admin/img/icon-deletelink.svg HTTP/1.1" 200 689
+INFO 2026-02-24 13:15:46,613 log 21568 19356 "GET /static/admin/js/change_form.js HTTP/1.1" 200 606
+INFO 2026-02-24 13:15:46,803 log 21568 12692 "GET /static/admin/img/icon-clock.svg HTTP/1.1" 200 805
+INFO 2026-02-24 13:15:46,804 log 21568 19356 "GET /static/admin/img/icon-calendar.svg HTTP/1.1" 200 1112
+INFO 2026-02-24 13:16:08,189 log 21568 19356 "GET /admin/ HTTP/1.1" 200 22807
+INFO 2026-02-24 13:16:10,747 log 21568 19356 "GET /admin/accounts/customuser/ HTTP/1.1" 200 87185
+INFO 2026-02-24 13:16:10,801 log 21568 19356 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-24 13:16:10,828 log 21568 12692 "GET /static/admin/img/icon-yes.svg HTTP/1.1" 200 558
+INFO 2026-02-24 13:16:16,520 log 21568 12692 "GET /admin/accounts/customuser/?o=5.1 HTTP/1.1" 200 90509
+INFO 2026-02-24 13:16:16,567 log 21568 12692 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-24 13:16:41,311 log 21568 2684 "OPTIONS /api/accounts/auth/login/ HTTP/1.1" 200 0
+WARNING 2026-02-24 13:16:51,056 log 21568 12692 Not Found: /
+WARNING 2026-02-24 13:16:51,057 log 21568 12692 "GET / HTTP/1.1" 404 4961
+INFO 2026-02-24 13:17:01,393 log 21568 12692 "GET /attendance HTTP/1.1" 301 0
+ERROR 2026-02-24 13:17:01,743 log 21568 12692 Internal Server Error: /attendance/
+Traceback (most recent call last):
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\core\handlers\base.py", line 221, in _get_response
+    response = response.render()
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\defaulttags.py", line 249, in render
+    nodelist.append(node.render_annotated(context))
+                    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\defaulttags.py", line 511, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\urls\base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\urls\resolvers.py", line 842, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'attendance-update' with arguments '(UUID('00706c37-b3e3-41b0-a1ac-e94c593c3d23'),)' not found. 1 pattern(s) tried: ['attendance/update/(?P<pk>[0-9]+)/\\Z']
+ERROR 2026-02-24 13:17:01,763 log 21568 12692 "GET /attendance/ HTTP/1.1" 500 216722
+ERROR 2026-02-24 13:17:17,758 log 21568 12692 Internal Server Error: /students/
+Traceback (most recent call last):
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\core\handlers\base.py", line 221, in _get_response
+    response = response.render()
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\defaulttags.py", line 249, in render
+    nodelist.append(node.render_annotated(context))
+                    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\defaulttags.py", line 511, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\urls\base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\urls\resolvers.py", line 842, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'student_detail' with arguments '(UUID('91ee51fb-263a-49b3-974f-a9d44493757d'),)' not found. 1 pattern(s) tried: ['students/(?P<pk>[0-9]+)/\\Z']
+ERROR 2026-02-24 13:17:17,762 log 21568 12692 "GET /students/ HTTP/1.1" 500 188350
+WARNING 2026-02-24 13:17:33,337 log 21568 12692 Not Found: /students/ADM55035
+WARNING 2026-02-24 13:17:33,337 log 21568 12692 "GET /students/ADM55035 HTTP/1.1" 404 6527
+INFO 2026-02-24 13:17:45,513 middleware 21568 12692 API Request: {'method': 'GET', 'path': '/api/students/', 'status_code': 200, 'user': 'anonymous', 'duration_ms': 1014.92}
+INFO 2026-02-24 13:17:45,514 log 21568 12692 "GET /api/students/ HTTP/1.1" 200 10478
+INFO 2026-02-24 13:17:45,590 log 21568 13656 "GET /static/rest_framework/css/prettify.css HTTP/1.1" 200 817
+INFO 2026-02-24 13:17:45,590 log 21568 19072 "GET /static/rest_framework/css/default.css HTTP/1.1" 200 1152
+INFO 2026-02-24 13:17:45,591 log 21568 19356 "GET /static/rest_framework/css/bootstrap-tweaks.css HTTP/1.1" 200 3426
+INFO 2026-02-24 13:17:45,594 log 21568 12692 "GET /static/rest_framework/css/bootstrap.min.css HTTP/1.1" 200 121457
+INFO 2026-02-24 13:17:45,644 log 21568 21600 "GET /static/rest_framework/js/ajax-form.js HTTP/1.1" 200 3796
+INFO 2026-02-24 13:17:45,666 log 21568 21600 "GET /static/rest_framework/js/load-ajax-form.js HTTP/1.1" 200 59
+INFO 2026-02-24 13:17:45,669 log 21568 13656 "GET /static/rest_framework/js/csrf.js HTTP/1.1" 200 1793
+INFO 2026-02-24 13:17:45,669 log 21568 12692 "GET /static/rest_framework/js/default.js HTTP/1.1" 200 1268
+INFO 2026-02-24 13:17:45,683 log 21568 10360 "GET /static/rest_framework/js/jquery-3.7.1.min.js HTTP/1.1" 200 87533
+INFO 2026-02-24 13:17:45,694 log 21568 19072 "GET /static/rest_framework/js/prettify-min.js HTTP/1.1" 200 13632
+INFO 2026-02-24 13:17:45,704 log 21568 19356 "GET /static/rest_framework/js/bootstrap.min.js HTTP/1.1" 200 39680
+INFO 2026-02-24 13:17:45,794 log 21568 19356 "GET /static/rest_framework/img/grid.png HTTP/1.1" 200 1458
+INFO 2026-02-24 13:17:58,214 middleware 21568 19356 API Request: {'method': 'GET', 'path': '/api/students/', 'status_code': 200, 'user': 'anonymous', 'duration_ms': 1.15}
+INFO 2026-02-24 13:17:58,215 log 21568 19356 "GET /api/students/?format=json HTTP/1.1" 200 183
+WARNING 2026-02-24 13:18:06,327 middleware 21568 19356 API Warning 401: {'method': 'GET', 'path': '/api/students/parents/', 'status_code': 401, 'user': 'anonymous', 'duration_ms': 10.26}
+WARNING 2026-02-24 13:18:06,328 log 21568 19356 Unauthorized: /api/students/parents/
+WARNING 2026-02-24 13:18:06,328 log 21568 19356 "GET /api/students/parents/ HTTP/1.1" 401 10152
+INFO 2026-02-24 13:18:13,323 middleware 21568 19356 API Request: {'method': 'GET', 'path': '/api/', 'status_code': 200, 'user': 'anonymous', 'duration_ms': 11.3}
+INFO 2026-02-24 13:18:13,325 log 21568 19356 "GET /api/ HTTP/1.1" 200 10141
+WARNING 2026-02-24 13:18:15,160 middleware 21568 19356 API Warning 401: {'method': 'GET', 'path': '/api/users/', 'status_code': 401, 'user': 'anonymous', 'duration_ms': 6.18}
+WARNING 2026-02-24 13:18:15,161 log 21568 19356 Unauthorized: /api/users/
+WARNING 2026-02-24 13:18:15,162 log 21568 19356 "GET /api/users/ HTTP/1.1" 401 9979
+WARNING 2026-02-24 13:18:21,224 log 21568 19356 Not Found: /
+WARNING 2026-02-24 13:18:21,224 log 21568 19356 "GET / HTTP/1.1" 404 4961
+INFO 2026-02-24 13:18:39,399 middleware 21568 19356 API Request: {'method': 'GET', 'path': '/api/attendance/', 'status_code': 200, 'user': 'anonymous', 'duration_ms': 4.43}
+INFO 2026-02-24 13:18:39,400 log 21568 19356 "GET /api/attendance/ HTTP/1.1" 200 10332
+WARNING 2026-02-24 13:18:42,191 middleware 21568 19356 API Warning 401: {'method': 'GET', 'path': '/api/attendance/records/', 'status_code': 401, 'user': 'anonymous', 'duration_ms': 4.41}
+WARNING 2026-02-24 13:18:42,192 log 21568 19356 Unauthorized: /api/attendance/records/
+WARNING 2026-02-24 13:18:42,192 log 21568 19356 "GET /api/attendance/records/ HTTP/1.1" 401 10188
+INFO 2026-02-24 13:18:57,598 middleware 21568 19356 API Request: {'method': 'GET', 'path': '/api/attendance/', 'status_code': 200, 'user': 'anonymous', 'duration_ms': 4.82}
+INFO 2026-02-24 13:18:57,599 log 21568 19356 "GET /api/attendance/ HTTP/1.1" 200 10332
+INFO 2026-02-24 13:18:59,205 middleware 21568 19356 API Request: {'method': 'GET', 'path': '/api/', 'status_code': 200, 'user': 'anonymous', 'duration_ms': 4.76}
+INFO 2026-02-24 13:18:59,206 log 21568 19356 "GET /api/ HTTP/1.1" 200 10141
+WARNING 2026-02-24 13:19:04,070 middleware 21568 19356 API Warning 401: {'method': 'GET', 'path': '/api/users/', 'status_code': 401, 'user': 'anonymous', 'duration_ms': 5.36}
+WARNING 2026-02-24 13:19:04,071 log 21568 19356 Unauthorized: /api/users/
+WARNING 2026-02-24 13:19:04,072 log 21568 19356 "GET /api/users/ HTTP/1.1" 401 9979
+WARNING 2026-02-24 13:19:13,670 middleware 21568 19356 API Warning 401: {'method': 'GET', 'path': '/api/users/', 'status_code': 401, 'user': 'anonymous', 'duration_ms': 3.17}
+WARNING 2026-02-24 13:19:13,671 log 21568 19356 Unauthorized: /api/users/
+WARNING 2026-02-24 13:19:13,671 log 21568 19356 "GET /api/users/ HTTP/1.1" 401 9979
+WARNING 2026-02-24 13:19:16,862 middleware 21568 19356 API Warning 401: {'method': 'GET', 'path': '/api/users/', 'status_code': 401, 'user': 'anonymous', 'duration_ms': 4.03}
+WARNING 2026-02-24 13:19:16,863 log 21568 19356 Unauthorized: /api/users/
+WARNING 2026-02-24 13:19:16,864 log 21568 19356 "GET /api/users/?format=api HTTP/1.1" 401 10023
+INFO 2026-02-24 13:22:26,093 log 21568 14856 "OPTIONS /api/accounts/auth/login/ HTTP/1.1" 200 0
+INFO 2026-02-24 13:25:56,159 autoreload 21568 3180 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\school_management\settings.py changed, reloading.
+INFO 2026-02-24 13:25:56,647 autoreload 18100 380 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\school_management\settings.py changed, reloading.
+INFO 2026-02-24 13:25:58,280 autoreload 23312 10600 Watching for file changes with StatReloader
+INFO 2026-02-24 13:25:58,855 autoreload 5052 21884 Watching for file changes with StatReloader
+INFO 2026-02-24 13:26:37,932 autoreload 12508 20064 Watching for file changes with StatReloader
+WARNING 2026-02-24 13:26:44,248 middleware 5052 19448 API Warning 401: {'method': 'GET', 'path': '/api/users/', 'status_code': 401, 'user': 'anonymous', 'duration_ms': 60.1}
+WARNING 2026-02-24 13:26:44,251 log 5052 19448 Unauthorized: /api/users/
+WARNING 2026-02-24 13:26:44,251 log 5052 19448 "GET /api/users/?format=api HTTP/1.1" 401 10023
+INFO 2026-02-24 13:26:44,606 log 5052 6264 "GET /static/rest_framework/css/bootstrap-tweaks.css HTTP/1.1" 200 3426
+INFO 2026-02-24 13:26:44,606 log 5052 16796 "GET /static/rest_framework/js/ajax-form.js HTTP/1.1" 200 3796
+INFO 2026-02-24 13:26:44,612 log 5052 6264 "GET /static/rest_framework/js/csrf.js HTTP/1.1" 200 1793
+INFO 2026-02-24 13:26:44,617 log 5052 22452 "GET /static/rest_framework/css/default.css HTTP/1.1" 200 1152
+INFO 2026-02-24 13:26:44,618 log 5052 13576 "GET /static/rest_framework/css/prettify.css HTTP/1.1" 200 817
+INFO 2026-02-24 13:26:44,619 log 5052 16796 "GET /static/rest_framework/js/bootstrap.min.js HTTP/1.1" 200 39680
+INFO 2026-02-24 13:26:44,622 log 5052 6264 "GET /static/rest_framework/js/prettify-min.js HTTP/1.1" 200 13632
+INFO 2026-02-24 13:26:44,622 log 5052 19448 "GET /static/rest_framework/css/bootstrap.min.css HTTP/1.1" 200 121457
+INFO 2026-02-24 13:26:44,624 log 5052 22452 "GET /static/rest_framework/js/load-ajax-form.js HTTP/1.1" 200 59
+INFO 2026-02-24 13:26:44,625 log 5052 13576 "GET /static/rest_framework/js/default.js HTTP/1.1" 200 1268
+INFO 2026-02-24 13:26:44,626 log 5052 22492 "GET /static/rest_framework/js/jquery-3.7.1.min.js HTTP/1.1" 200 87533
+INFO 2026-02-24 13:26:44,643 log 5052 13576 "GET /static/rest_framework/img/grid.png HTTP/1.1" 200 1458
+WARNING 2026-02-24 13:26:44,790 log 5052 13576 Not Found: /favicon.ico
+WARNING 2026-02-24 13:26:44,793 log 5052 13576 "GET /favicon.ico HTTP/1.1" 404 5012
+WARNING 2026-02-24 13:26:47,309 log 5052 13576 Not Found: /
+WARNING 2026-02-24 13:26:47,310 log 5052 13576 "GET / HTTP/1.1" 404 4961
+INFO 2026-02-24 13:27:04,216 log 5052 5040 "OPTIONS /api/accounts/auth/login/ HTTP/1.1" 200 0
+WARNING 2026-02-24 13:27:04,224 middleware 5052 5040 API Warning 404: {'method': 'POST', 'path': '/api/accounts/auth/login/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 5.45}
+WARNING 2026-02-24 13:27:04,225 log 5052 5040 Not Found: /api/accounts/auth/login/
+WARNING 2026-02-24 13:27:04,226 log 5052 5040 "POST /api/accounts/auth/login/ HTTP/1.1" 404 8427
+WARNING 2026-02-24 13:27:08,706 middleware 5052 5040 API Warning 404: {'method': 'POST', 'path': '/api/accounts/auth/login/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 4.72}
+WARNING 2026-02-24 13:27:08,707 log 5052 5040 Not Found: /api/accounts/auth/login/
+WARNING 2026-02-24 13:27:08,707 log 5052 5040 "POST /api/accounts/auth/login/ HTTP/1.1" 404 8427
+WARNING 2026-02-24 13:28:12,782 middleware 5052 5040 API Warning 404: {'method': 'POST', 'path': '/api/accounts/auth/login/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 5.14}
+WARNING 2026-02-24 13:28:12,783 log 5052 5040 Not Found: /api/accounts/auth/login/
+WARNING 2026-02-24 13:28:12,783 log 5052 5040 "POST /api/accounts/auth/login/ HTTP/1.1" 404 8427
+WARNING 2026-02-24 13:28:19,761 middleware 5052 13576 API Warning 404: {'method': 'GET', 'path': '/api/accounts/auth/login/', 'status_code': 404, 'user': 'admin', 'duration_ms': 5.64}
+WARNING 2026-02-24 13:28:19,761 log 5052 13576 Not Found: /api/accounts/auth/login/
+WARNING 2026-02-24 13:28:19,762 log 5052 13576 "GET /api/accounts/auth/login/ HTTP/1.1" 404 8426
+INFO 2026-02-24 13:31:57,550 autoreload 5052 21884 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\school_management\urls.py changed, reloading.
+INFO 2026-02-24 13:31:59,735 autoreload 22164 8800 Watching for file changes with StatReloader
+INFO 2026-02-24 13:33:26,394 autoreload 18644 21404 Watching for file changes with StatReloader
+INFO 2026-02-24 13:33:44,807 middleware 18644 20568 API Request: {'method': 'POST', 'path': '/api/auth/login/', 'status_code': 200, 'user': 'anonymous', 'duration_ms': 708.28}
+INFO 2026-02-24 13:33:44,811 log 18644 20568 "POST /api/auth/login/ HTTP/1.1" 200 626
+INFO 2026-02-24 13:33:44,824 middleware 18644 15852 API Request: {'method': 'POST', 'path': '/api/auth/refresh/', 'status_code': 200, 'user': 'anonymous', 'duration_ms': 12.35}
+INFO 2026-02-24 13:33:44,825 log 18644 15852 "POST /api/auth/refresh/ HTTP/1.1" 200 626
+WARNING 2026-02-24 13:33:45,349 middleware 18644 19436 API Warning 401: {'method': 'POST', 'path': '/api/auth/login/', 'status_code': 401, 'user': 'anonymous', 'duration_ms': 520.72}
+WARNING 2026-02-24 13:33:45,349 log 18644 19436 Unauthorized: /api/auth/login/
+WARNING 2026-02-24 13:33:45,349 log 18644 19436 "POST /api/auth/login/ HTTP/1.1" 401 90
+WARNING 2026-02-24 13:33:45,358 middleware 18644 6240 API Warning 404: {'method': 'GET', 'path': '/api/students/students/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 5.73}
+WARNING 2026-02-24 13:33:45,358 log 18644 6240 Not Found: /api/students/students/
+WARNING 2026-02-24 13:33:45,359 log 18644 6240 "GET /api/students/students/ HTTP/1.1" 404 8933
+WARNING 2026-02-24 13:33:45,366 middleware 18644 10984 API Warning 404: {'method': 'GET', 'path': '/api/teachers/teachers/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 3.54}
+WARNING 2026-02-24 13:33:45,367 log 18644 10984 Not Found: /api/teachers/teachers/
+WARNING 2026-02-24 13:33:45,367 log 18644 10984 "GET /api/teachers/teachers/ HTTP/1.1" 404 7363
+INFO 2026-02-24 13:33:45,451 middleware 18644 12624 API Request: {'method': 'GET', 'path': '/api/academics/classes/', 'status_code': 200, 'user': 'superadmin7785', 'duration_ms': 81.16}
+INFO 2026-02-24 13:33:45,452 log 18644 12624 "GET /api/academics/classes/ HTTP/1.1" 200 2486
+INFO 2026-02-24 13:33:45,491 middleware 18644 18520 API Request: {'method': 'GET', 'path': '/api/attendance/', 'status_code': 200, 'user': 'superadmin7785', 'duration_ms': 34.42}
+INFO 2026-02-24 13:33:45,492 log 18644 18520 "GET /api/attendance/ HTTP/1.1" 200 103
+INFO 2026-02-24 13:33:45,520 middleware 18644 7796 API Request: {'method': 'GET', 'path': '/api/exams/exams/', 'status_code': 200, 'user': 'superadmin7785', 'duration_ms': 25.84}
+INFO 2026-02-24 13:33:45,521 log 18644 7796 "GET /api/exams/exams/ HTTP/1.1" 200 8373
+INFO 2026-02-24 13:33:45,560 middleware 18644 22560 API Request: {'method': 'GET', 'path': '/api/fees/payments/', 'status_code': 200, 'user': 'superadmin7785', 'duration_ms': 36.36}
+INFO 2026-02-24 13:33:45,561 log 18644 22560 "GET /api/fees/payments/ HTTP/1.1" 200 9561
+WARNING 2026-02-24 13:33:45,570 middleware 18644 23292 API Warning 404: {'method': 'GET', 'path': '/api/students/students/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 4.95}
+WARNING 2026-02-24 13:33:45,570 log 18644 23292 Not Found: /api/students/students/
+WARNING 2026-02-24 13:33:45,570 log 18644 23292 "GET /api/students/students/ HTTP/1.1" 404 8933
+WARNING 2026-02-24 13:36:38,602 log 18644 21984 Not Found: /
+WARNING 2026-02-24 13:36:38,641 log 18644 21984 "GET / HTTP/1.1" 404 5119
+WARNING 2026-02-24 13:36:38,773 log 18644 21984 Not Found: /favicon.ico
+WARNING 2026-02-24 13:36:38,774 log 18644 21984 "GET /favicon.ico HTTP/1.1" 404 5170
+WARNING 2026-02-24 13:36:58,194 log 18644 19772 Not Found: /
+WARNING 2026-02-24 13:36:58,205 log 18644 19772 "GET / HTTP/1.1" 404 5119
+WARNING 2026-02-24 13:36:58,347 log 18644 19772 Not Found: /favicon.ico
+WARNING 2026-02-24 13:36:58,349 log 18644 19772 "GET /favicon.ico HTTP/1.1" 404 5170
+WARNING 2026-02-24 13:37:57,179 log 18644 6748 Not Found: /
+WARNING 2026-02-24 13:37:57,192 log 18644 6748 "GET / HTTP/1.1" 404 5119
+WARNING 2026-02-24 13:38:15,204 log 18644 9388 Not Found: /login
+WARNING 2026-02-24 13:38:15,207 log 18644 9388 "GET /login HTTP/1.1" 404 5152
+INFO 2026-02-24 13:38:22,561 log 18644 9388 "GET /accounts/login/ HTTP/1.1" 200 6002
+INFO 2026-02-24 13:38:22,927 log 18644 9388 "GET /static/css/style.css HTTP/1.1" 200 2287
+INFO 2026-02-24 13:38:22,927 log 18644 20076 "GET /static/js/main.js HTTP/1.1" 200 1232
+WARNING 2026-02-24 13:38:51,224 mixins 18644 20076 Unauthorized access attempt: Anonymous user tried to access /students/
+INFO 2026-02-24 13:38:52,078 log 18644 20076 "GET /students/ HTTP/1.1" 302 0
+INFO 2026-02-24 13:38:52,130 log 18644 20076 "GET /accounts/login/ HTTP/1.1" 200 6307
+WARNING 2026-02-24 13:39:11,415 log 18644 20076 Not Found: /
+WARNING 2026-02-24 13:39:11,420 log 18644 20076 "GET / HTTP/1.1" 404 5119
+WARNING 2026-02-24 13:39:45,941 log 18644 20076 Not Found: /
+WARNING 2026-02-24 13:39:45,946 log 18644 20076 "GET / HTTP/1.1" 404 5119
+INFO 2026-02-24 13:39:53,335 log 18644 20076 "GET /accounts/login/ HTTP/1.1" 200 6002
+INFO 2026-02-24 13:40:07,150 log 18644 20076 "POST /accounts/login/ HTTP/1.1" 302 0
+WARNING 2026-02-24 13:40:07,228 mixins 18644 20076 Unauthorized access: superadmin7785 (SUPER_ADMIN) tried to access /students/
+WARNING 2026-02-24 13:40:07,246 log 18644 20076 Forbidden: /students/
+WARNING 2026-02-24 13:40:07,247 log 18644 20076 "GET /students/ HTTP/1.1" 403 70
+INFO 2026-02-24 13:42:37,731 middleware 18644 15944 API Request: {'method': 'POST', 'path': '/api/auth/login/', 'status_code': 200, 'user': 'anonymous', 'duration_ms': 1354.21}
+INFO 2026-02-24 13:42:37,750 log 18644 15944 "POST /api/auth/login/ HTTP/1.1" 200 626
+INFO 2026-02-24 13:42:37,806 middleware 18644 9884 API Request: {'method': 'POST', 'path': '/api/auth/refresh/', 'status_code': 200, 'user': 'anonymous', 'duration_ms': 45.17}
+INFO 2026-02-24 13:42:37,808 log 18644 9884 "POST /api/auth/refresh/ HTTP/1.1" 200 626
+WARNING 2026-02-24 13:42:38,571 middleware 18644 20812 API Warning 401: {'method': 'POST', 'path': '/api/auth/login/', 'status_code': 401, 'user': 'anonymous', 'duration_ms': 754.5}
+WARNING 2026-02-24 13:42:38,572 log 18644 20812 Unauthorized: /api/auth/login/
+WARNING 2026-02-24 13:42:38,572 log 18644 20812 "POST /api/auth/login/ HTTP/1.1" 401 90
+WARNING 2026-02-24 13:42:38,600 middleware 18644 23100 API Warning 404: {'method': 'GET', 'path': '/api/students/students/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 20.86}
+WARNING 2026-02-24 13:42:38,600 log 18644 23100 Not Found: /api/students/students/
+WARNING 2026-02-24 13:42:38,601 log 18644 23100 "GET /api/students/students/ HTTP/1.1" 404 8933
+WARNING 2026-02-24 13:42:38,610 middleware 18644 18204 API Warning 404: {'method': 'GET', 'path': '/api/teachers/teachers/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 6.39}
+WARNING 2026-02-24 13:42:38,611 log 18644 18204 Not Found: /api/teachers/teachers/
+WARNING 2026-02-24 13:42:38,612 log 18644 18204 "GET /api/teachers/teachers/ HTTP/1.1" 404 7363
+INFO 2026-02-24 13:42:38,786 middleware 18644 23452 API Request: {'method': 'GET', 'path': '/api/academics/classes/', 'status_code': 200, 'user': 'superadmin7785', 'duration_ms': 170.92}
+INFO 2026-02-24 13:42:38,787 log 18644 23452 "GET /api/academics/classes/ HTTP/1.1" 200 2486
+INFO 2026-02-24 13:42:38,818 middleware 18644 3228 API Request: {'method': 'GET', 'path': '/api/attendance/', 'status_code': 200, 'user': 'superadmin7785', 'duration_ms': 23.61}
+INFO 2026-02-24 13:42:38,819 log 18644 3228 "GET /api/attendance/ HTTP/1.1" 200 103
+INFO 2026-02-24 13:42:38,862 middleware 18644 11132 API Request: {'method': 'GET', 'path': '/api/exams/exams/', 'status_code': 200, 'user': 'superadmin7785', 'duration_ms': 39.41}
+INFO 2026-02-24 13:42:38,863 log 18644 11132 "GET /api/exams/exams/ HTTP/1.1" 200 8373
+INFO 2026-02-24 13:42:38,919 middleware 18644 18124 API Request: {'method': 'GET', 'path': '/api/fees/payments/', 'status_code': 200, 'user': 'superadmin7785', 'duration_ms': 48.52}
+INFO 2026-02-24 13:42:38,920 log 18644 18124 "GET /api/fees/payments/ HTTP/1.1" 200 9561
+WARNING 2026-02-24 13:42:38,931 middleware 18644 23212 API Warning 404: {'method': 'GET', 'path': '/api/students/students/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 7.46}
+WARNING 2026-02-24 13:42:38,931 log 18644 23212 Not Found: /api/students/students/
+WARNING 2026-02-24 13:42:38,932 log 18644 23212 "GET /api/students/students/ HTTP/1.1" 404 8933
+INFO 2026-02-24 13:52:24,814 autoreload 10996 23408 Watching for file changes with StatReloader
+WARNING 2026-02-24 13:52:29,583 log 18644 23108 Not Found: /
+WARNING 2026-02-24 13:52:29,590 log 18644 23108 "GET / HTTP/1.1" 404 5119
+INFO 2026-02-24 13:53:06,287 log 18644 23108 "GET /accounts/login/ HTTP/1.1" 200 5762
+INFO 2026-02-24 13:53:06,348 log 18644 2812 "GET /static/js/main.js HTTP/1.1" 200 1232
+INFO 2026-02-24 13:53:06,349 log 18644 23108 "GET /static/css/style.css HTTP/1.1" 200 2287
+INFO 2026-02-24 13:53:21,476 log 18644 23108 "POST /accounts/login/ HTTP/1.1" 302 0
+ERROR 2026-02-24 13:53:21,633 log 18644 23108 Internal Server Error: /students/
+Traceback (most recent call last):
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\core\handlers\base.py", line 221, in _get_response
+    response = response.render()
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\defaulttags.py", line 249, in render
+    nodelist.append(node.render_annotated(context))
+                    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\defaulttags.py", line 511, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\urls\base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\urls\resolvers.py", line 842, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'student_detail' with arguments '(UUID('91ee51fb-263a-49b3-974f-a9d44493757d'),)' not found. 1 pattern(s) tried: ['students/(?P<pk>[0-9]+)/\\Z']
+ERROR 2026-02-24 13:53:21,668 log 18644 23108 "GET /students/ HTTP/1.1" 500 188691
+ERROR 2026-02-24 13:53:28,782 log 18644 23108 Internal Server Error: /students/
+Traceback (most recent call last):
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\core\handlers\base.py", line 221, in _get_response
+    response = response.render()
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\defaulttags.py", line 249, in render
+    nodelist.append(node.render_annotated(context))
+                    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\defaulttags.py", line 511, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\urls\base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\urls\resolvers.py", line 842, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'student_detail' with arguments '(UUID('91ee51fb-263a-49b3-974f-a9d44493757d'),)' not found. 1 pattern(s) tried: ['students/(?P<pk>[0-9]+)/\\Z']
+ERROR 2026-02-24 13:53:28,786 log 18644 23108 "GET /students/ HTTP/1.1" 500 188554
+INFO 2026-02-24 13:53:42,171 log 18644 23108 "GET /admin/ HTTP/1.1" 200 22933
+INFO 2026-02-24 13:53:42,220 log 18644 23108 "GET /static/admin/css/base.css HTTP/1.1" 304 0
+INFO 2026-02-24 13:53:42,221 log 18644 9172 "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 304 0
+INFO 2026-02-24 13:53:42,222 log 18644 2812 "GET /static/admin/css/dark_mode.css HTTP/1.1" 304 0
+INFO 2026-02-24 13:53:42,229 log 18644 20792 "GET /static/admin/css/dashboard.css HTTP/1.1" 304 0
+INFO 2026-02-24 13:53:42,231 log 18644 14556 "GET /static/admin/css/responsive.css HTTP/1.1" 304 0
+INFO 2026-02-24 13:53:42,235 log 18644 22932 "GET /static/admin/js/theme.js HTTP/1.1" 304 0
+INFO 2026-02-24 13:53:42,393 log 18644 22932 "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 304 0
+INFO 2026-02-24 13:53:42,408 log 18644 20792 "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 304 0
+INFO 2026-02-24 13:53:42,409 log 18644 22932 "GET /static/admin/img/icon-yes.svg HTTP/1.1" 304 0
+INFO 2026-02-24 13:53:42,409 log 18644 14556 "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 304 0
+INFO 2026-02-24 13:53:45,554 log 18644 14556 "POST /admin/logout/ HTTP/1.1" 302 0
+INFO 2026-02-24 13:53:45,559 log 18644 14556 "GET /accounts/login/ HTTP/1.1" 200 6002
+INFO 2026-02-24 13:53:52,408 log 18644 14556 "POST /accounts/login/ HTTP/1.1" 302 0
+ERROR 2026-02-24 13:53:52,484 log 18644 14556 Internal Server Error: /students/
+Traceback (most recent call last):
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\core\handlers\base.py", line 221, in _get_response
+    response = response.render()
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\defaulttags.py", line 249, in render
+    nodelist.append(node.render_annotated(context))
+                    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\defaulttags.py", line 511, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\urls\base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\urls\resolvers.py", line 842, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'student_detail' with arguments '(UUID('91ee51fb-263a-49b3-974f-a9d44493757d'),)' not found. 1 pattern(s) tried: ['students/(?P<pk>[0-9]+)/\\Z']
+ERROR 2026-02-24 13:53:52,489 log 18644 14556 "GET /students/ HTTP/1.1" 500 188691
+WARNING 2026-02-24 13:54:00,266 log 18644 14556 Not Found: /
+WARNING 2026-02-24 13:54:00,268 log 18644 14556 "GET / HTTP/1.1" 404 5119
+INFO 2026-02-24 13:54:06,737 log 18644 14556 "GET /admin/ HTTP/1.1" 200 22933
+INFO 2026-02-24 13:54:10,662 log 18644 14556 "POST /admin/logout/ HTTP/1.1" 302 0
+INFO 2026-02-24 13:54:10,668 log 18644 14556 "GET /accounts/login/ HTTP/1.1" 200 6002
+INFO 2026-02-24 13:54:12,625 log 18644 14556 "GET /admin/ HTTP/1.1" 302 0
+INFO 2026-02-24 13:54:12,667 log 18644 14556 "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4084
+INFO 2026-02-24 13:54:12,695 log 18644 14556 "GET /static/admin/css/login.css HTTP/1.1" 304 0
+INFO 2026-02-24 13:54:17,858 log 18644 14556 "POST /admin/login/?next=/admin/ HTTP/1.1" 302 0
+INFO 2026-02-24 13:54:17,877 log 18644 14556 "GET /admin/ HTTP/1.1" 200 22807
+INFO 2026-02-24 13:54:28,071 log 18644 18832 "OPTIONS /api/auth/login/ HTTP/1.1" 200 0
+INFO 2026-02-24 13:54:28,657 middleware 18644 18832 API Request: {'method': 'POST', 'path': '/api/auth/login/', 'status_code': 200, 'user': 'anonymous', 'duration_ms': 584.02}
+INFO 2026-02-24 13:54:28,658 log 18644 18832 "POST /api/auth/login/ HTTP/1.1" 200 626
+INFO 2026-02-24 13:54:28,664 log 18644 18832 "OPTIONS /api/users/me/ HTTP/1.1" 200 0
+INFO 2026-02-24 13:54:28,689 middleware 18644 18832 API Request: {'method': 'GET', 'path': '/api/users/me/', 'status_code': 200, 'user': 'admin', 'duration_ms': 21.46}
+INFO 2026-02-24 13:54:28,689 log 18644 18832 "GET /api/users/me/ HTTP/1.1" 200 302
+INFO 2026-02-24 13:54:53,770 log 18644 14556 "GET /admin/ HTTP/1.1" 200 22807
+INFO 2026-02-24 13:54:57,091 log 18644 14556 "POST /admin/logout/ HTTP/1.1" 302 0
+INFO 2026-02-24 13:54:57,096 log 18644 14556 "GET /accounts/login/ HTTP/1.1" 200 6002
+WARNING 2026-02-24 13:54:58,578 mixins 18644 14556 Unauthorized access attempt: Anonymous user tried to access /students/
+INFO 2026-02-24 13:54:58,592 log 18644 14556 "GET /students/ HTTP/1.1" 302 0
+INFO 2026-02-24 13:54:58,605 log 18644 14556 "GET /accounts/login/ HTTP/1.1" 200 6307
+INFO 2026-02-24 13:55:05,298 log 18644 14556 "POST /accounts/login/ HTTP/1.1" 302 0
+ERROR 2026-02-24 13:55:05,347 log 18644 14556 Internal Server Error: /students/
+Traceback (most recent call last):
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\core\handlers\base.py", line 221, in _get_response
+    response = response.render()
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\defaulttags.py", line 249, in render
+    nodelist.append(node.render_annotated(context))
+                    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\defaulttags.py", line 511, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\urls\base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\urls\resolvers.py", line 842, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'student_detail' with arguments '(UUID('91ee51fb-263a-49b3-974f-a9d44493757d'),)' not found. 1 pattern(s) tried: ['students/(?P<pk>[0-9]+)/\\Z']
+ERROR 2026-02-24 13:55:05,349 log 18644 14556 "GET /students/ HTTP/1.1" 500 188691
+INFO 2026-02-24 13:59:01,626 autoreload 18644 21404 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\students\urls.py changed, reloading.
+INFO 2026-02-24 13:59:01,723 autoreload 22164 8800 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\students\urls.py changed, reloading.
+INFO 2026-02-24 13:59:01,777 autoreload 10996 23408 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\students\urls.py changed, reloading.
+INFO 2026-02-24 13:59:06,346 autoreload 21628 14576 Watching for file changes with StatReloader
+INFO 2026-02-24 13:59:07,703 autoreload 4460 23372 Watching for file changes with StatReloader
+INFO 2026-02-24 13:59:07,703 autoreload 15308 13552 Watching for file changes with StatReloader
+INFO 2026-02-24 13:59:18,233 autoreload 21628 14576 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\teachers\urls.py changed, reloading.
+INFO 2026-02-24 13:59:18,927 autoreload 15308 13552 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\teachers\urls.py changed, reloading.
+INFO 2026-02-24 13:59:18,929 autoreload 4460 23372 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\teachers\urls.py changed, reloading.
+INFO 2026-02-24 13:59:19,268 autoreload 5708 22748 Watching for file changes with StatReloader
+INFO 2026-02-24 13:59:20,303 autoreload 15740 384 Watching for file changes with StatReloader
+INFO 2026-02-24 13:59:20,303 autoreload 18244 22940 Watching for file changes with StatReloader
+INFO 2026-02-24 13:59:47,230 autoreload 5708 22748 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\teachers\urls.py changed, reloading.
+INFO 2026-02-24 13:59:47,401 autoreload 18244 22940 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\teachers\urls.py changed, reloading.
+INFO 2026-02-24 13:59:48,267 autoreload 21892 4684 Watching for file changes with StatReloader
+INFO 2026-02-24 13:59:48,403 autoreload 7820 18468 Watching for file changes with StatReloader
+INFO 2026-02-24 13:59:48,403 autoreload 19376 13856 Watching for file changes with StatReloader
+INFO 2026-02-24 14:00:48,164 autoreload 19376 13856 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\subjects\urls.py changed, reloading.
+INFO 2026-02-24 14:00:48,232 autoreload 7820 18468 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\subjects\urls.py changed, reloading.
+INFO 2026-02-24 14:00:48,585 autoreload 21892 4684 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\subjects\urls.py changed, reloading.
+INFO 2026-02-24 14:00:50,785 autoreload 9520 22908 Watching for file changes with StatReloader
+INFO 2026-02-24 14:00:50,787 autoreload 18680 5088 Watching for file changes with StatReloader
+INFO 2026-02-24 14:02:28,144 middleware 9520 22728 API Request: {'method': 'GET', 'path': '/api/users/me/', 'status_code': 200, 'user': 'admin', 'duration_ms': 862.58}
+INFO 2026-02-24 14:02:28,170 basehttp 9520 22728 "GET /api/users/me/ HTTP/1.1" 200 302
+INFO 2026-02-24 14:02:29,981 middleware 9520 22728 API Request: {'method': 'GET', 'path': '/api/users/me/', 'status_code': 200, 'user': 'admin', 'duration_ms': 20.28}
+INFO 2026-02-24 14:02:29,983 basehttp 9520 22728 "GET /api/users/me/ HTTP/1.1" 200 302
+INFO 2026-02-24 14:02:30,112 basehttp 9520 22728 "OPTIONS /api/time_tables/timetables/ HTTP/1.1" 200 0
+INFO 2026-02-24 14:02:30,117 basehttp 9520 4808 "OPTIONS /api/exams/results/ HTTP/1.1" 200 0
+INFO 2026-02-24 14:02:30,120 basehttp 9520 8040 "OPTIONS /api/attendance/attendance/ HTTP/1.1" 200 0
+WARNING 2026-02-24 14:02:30,153 middleware 9520 4808 API Warning 404: {'method': 'GET', 'path': '/api/time_tables/timetables/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 30.32}
+WARNING 2026-02-24 14:02:30,161 middleware 9520 22728 API Warning 404: {'method': 'GET', 'path': '/api/attendance/attendance/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 28.85}
+WARNING 2026-02-24 14:02:30,162 log 9520 4808 Not Found: /api/time_tables/timetables/
+WARNING 2026-02-24 14:02:30,163 log 9520 22728 Not Found: /api/attendance/attendance/
+WARNING 2026-02-24 14:02:30,164 basehttp 9520 4808 "GET /api/time_tables/timetables/ HTTP/1.1" 404 5218
+WARNING 2026-02-24 14:02:30,164 basehttp 9520 22728 "GET /api/attendance/attendance/ HTTP/1.1" 404 7393
+INFO 2026-02-24 14:02:30,277 middleware 9520 8040 API Request: {'method': 'GET', 'path': '/api/exams/results/', 'status_code': 200, 'user': 'admin', 'duration_ms': 151.41}
+INFO 2026-02-24 14:02:30,279 basehttp 9520 8040 "GET /api/exams/results/ HTTP/1.1" 200 96
+WARNING 2026-02-24 14:04:58,551 middleware 9520 8040 API Warning 404: {'method': 'GET', 'path': '/api/time_tables/timetables/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 177.58}
+WARNING 2026-02-24 14:04:58,557 middleware 9520 22728 API Warning 404: {'method': 'GET', 'path': '/api/attendance/attendance/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 193.88}
+WARNING 2026-02-24 14:04:58,558 log 9520 8040 Not Found: /api/time_tables/timetables/
+WARNING 2026-02-24 14:04:58,563 log 9520 22728 Not Found: /api/attendance/attendance/
+WARNING 2026-02-24 14:04:58,566 basehttp 9520 8040 "GET /api/time_tables/timetables/ HTTP/1.1" 404 5218
+WARNING 2026-02-24 14:04:58,567 basehttp 9520 22728 "GET /api/attendance/attendance/ HTTP/1.1" 404 7393
+INFO 2026-02-24 14:04:58,887 middleware 9520 4808 API Request: {'method': 'GET', 'path': '/api/exams/results/', 'status_code': 200, 'user': 'admin', 'duration_ms': 506.11}
+INFO 2026-02-24 14:04:58,889 basehttp 9520 4808 "GET /api/exams/results/ HTTP/1.1" 200 96
+WARNING 2026-02-24 14:05:30,368 middleware 9520 4808 API Warning 404: {'method': 'GET', 'path': '/api/time_tables/timetables/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 106.1}
+WARNING 2026-02-24 14:05:30,385 middleware 9520 8040 API Warning 404: {'method': 'GET', 'path': '/api/attendance/attendance/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 57.85}
+WARNING 2026-02-24 14:05:30,385 log 9520 4808 Not Found: /api/time_tables/timetables/
+WARNING 2026-02-24 14:05:30,385 log 9520 8040 Not Found: /api/attendance/attendance/
+WARNING 2026-02-24 14:05:30,385 basehttp 9520 4808 "GET /api/time_tables/timetables/ HTTP/1.1" 404 5218
+WARNING 2026-02-24 14:05:30,385 basehttp 9520 8040 "GET /api/attendance/attendance/ HTTP/1.1" 404 7393
+INFO 2026-02-24 14:05:30,614 middleware 9520 22656 API Request: {'method': 'GET', 'path': '/api/users/me/', 'status_code': 200, 'user': 'admin', 'duration_ms': 246.34}
+INFO 2026-02-24 14:05:30,614 basehttp 9520 22656 "GET /api/users/me/ HTTP/1.1" 200 302
+INFO 2026-02-24 14:05:30,620 middleware 9520 22728 API Request: {'method': 'GET', 'path': '/api/exams/results/', 'status_code': 200, 'user': 'admin', 'duration_ms': 355.48}
+INFO 2026-02-24 14:05:30,620 basehttp 9520 22728 "GET /api/exams/results/ HTTP/1.1" 200 96
+INFO 2026-02-24 14:07:06,040 autoreload 3632 5548 Watching for file changes with StatReloader
+INFO 2026-02-24 14:07:13,253 log 7196 21328 "GET /students/ HTTP/1.1" 200 21842
+INFO 2026-02-24 14:07:19,943 middleware 7196 22760 API Request: {'method': 'GET', 'path': '/api/users/me/', 'status_code': 200, 'user': 'admin', 'duration_ms': 567.07}
+INFO 2026-02-24 14:07:19,944 log 7196 22760 "GET /api/users/me/ HTTP/1.1" 200 302
+WARNING 2026-02-24 14:07:20,034 middleware 7196 22760 API Warning 404: {'method': 'GET', 'path': '/api/time_tables/timetables/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 30.0}
+WARNING 2026-02-24 14:07:20,039 middleware 7196 17012 API Warning 404: {'method': 'GET', 'path': '/api/attendance/attendance/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 24.09}
+WARNING 2026-02-24 14:07:20,042 log 7196 22760 Not Found: /api/time_tables/timetables/
+WARNING 2026-02-24 14:07:20,044 log 7196 17012 Not Found: /api/attendance/attendance/
+WARNING 2026-02-24 14:07:20,046 log 7196 17012 "GET /api/attendance/attendance/ HTTP/1.1" 404 7393
+WARNING 2026-02-24 14:07:20,046 log 7196 22760 "GET /api/time_tables/timetables/ HTTP/1.1" 404 5218
+INFO 2026-02-24 14:07:20,099 middleware 7196 18220 API Request: {'method': 'GET', 'path': '/api/exams/results/', 'status_code': 200, 'user': 'admin', 'duration_ms': 89.44}
+INFO 2026-02-24 14:07:20,101 log 7196 18220 "GET /api/exams/results/ HTTP/1.1" 200 96
+INFO 2026-02-24 14:07:22,867 middleware 7196 18220 API Request: {'method': 'GET', 'path': '/api/users/me/', 'status_code': 200, 'user': 'admin', 'duration_ms': 18.54}
+INFO 2026-02-24 14:07:22,869 log 7196 18220 "GET /api/users/me/ HTTP/1.1" 200 302
+WARNING 2026-02-24 14:07:22,976 middleware 7196 18220 API Warning 404: {'method': 'GET', 'path': '/api/time_tables/timetables/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 10.97}
+WARNING 2026-02-24 14:07:22,986 middleware 7196 22760 API Warning 404: {'method': 'GET', 'path': '/api/attendance/attendance/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 17.1}
+WARNING 2026-02-24 14:07:22,986 log 7196 18220 Not Found: /api/time_tables/timetables/
+WARNING 2026-02-24 14:07:22,987 log 7196 22760 Not Found: /api/attendance/attendance/
+WARNING 2026-02-24 14:07:22,987 log 7196 18220 "GET /api/time_tables/timetables/ HTTP/1.1" 404 5218
+WARNING 2026-02-24 14:07:22,988 log 7196 22760 "GET /api/attendance/attendance/ HTTP/1.1" 404 7393
+INFO 2026-02-24 14:07:23,015 middleware 7196 17012 API Request: {'method': 'GET', 'path': '/api/exams/results/', 'status_code': 200, 'user': 'admin', 'duration_ms': 49.2}
+INFO 2026-02-24 14:07:23,016 log 7196 17012 "GET /api/exams/results/ HTTP/1.1" 200 96
+INFO 2026-02-24 14:07:28,070 log 7196 17012 "OPTIONS /api/users/me/ HTTP/1.1" 200 0
+INFO 2026-02-24 14:07:28,094 middleware 7196 17012 API Request: {'method': 'GET', 'path': '/api/users/me/', 'status_code': 200, 'user': 'admin', 'duration_ms': 19.18}
+INFO 2026-02-24 14:07:28,096 log 7196 17012 "GET /api/users/me/ HTTP/1.1" 200 302
+WARNING 2026-02-24 14:07:28,152 middleware 7196 18220 API Warning 404: {'method': 'GET', 'path': '/api/attendance/attendance/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 10.32}
+WARNING 2026-02-24 14:07:28,157 middleware 7196 17012 API Warning 404: {'method': 'GET', 'path': '/api/time_tables/timetables/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 21.65}
+WARNING 2026-02-24 14:07:28,158 log 7196 18220 Not Found: /api/attendance/attendance/
+WARNING 2026-02-24 14:07:28,159 log 7196 17012 Not Found: /api/time_tables/timetables/
+WARNING 2026-02-24 14:07:28,160 log 7196 18220 "GET /api/attendance/attendance/ HTTP/1.1" 404 7393
+WARNING 2026-02-24 14:07:28,161 log 7196 17012 "GET /api/time_tables/timetables/ HTTP/1.1" 404 5218
+INFO 2026-02-24 14:07:28,172 middleware 7196 22760 API Request: {'method': 'GET', 'path': '/api/exams/results/', 'status_code': 200, 'user': 'admin', 'duration_ms': 35.84}
+INFO 2026-02-24 14:07:28,173 log 7196 22760 "GET /api/exams/results/ HTTP/1.1" 200 96
+INFO 2026-02-24 14:07:44,540 middleware 7196 22760 API Request: {'method': 'POST', 'path': '/api/auth/login/', 'status_code': 200, 'user': 'anonymous', 'duration_ms': 675.71}
+INFO 2026-02-24 14:07:44,540 log 7196 22760 "POST /api/auth/login/ HTTP/1.1" 200 626
+INFO 2026-02-24 14:07:44,618 middleware 7196 22760 API Request: {'method': 'GET', 'path': '/api/users/me/', 'status_code': 200, 'user': 'admin', 'duration_ms': 14.45}
+INFO 2026-02-24 14:07:44,619 log 7196 22760 "GET /api/users/me/ HTTP/1.1" 200 302
+WARNING 2026-02-24 14:07:44,661 middleware 7196 22760 API Warning 404: {'method': 'GET', 'path': '/api/time_tables/timetables/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 14.58}
+WARNING 2026-02-24 14:07:44,665 middleware 7196 18220 API Warning 404: {'method': 'GET', 'path': '/api/attendance/attendance/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 16.42}
+WARNING 2026-02-24 14:07:44,666 log 7196 22760 Not Found: /api/time_tables/timetables/
+WARNING 2026-02-24 14:07:44,667 log 7196 18220 Not Found: /api/attendance/attendance/
+WARNING 2026-02-24 14:07:44,668 log 7196 22760 "GET /api/time_tables/timetables/ HTTP/1.1" 404 5218
+WARNING 2026-02-24 14:07:44,669 log 7196 18220 "GET /api/attendance/attendance/ HTTP/1.1" 404 7393
+INFO 2026-02-24 14:07:44,685 middleware 7196 17012 API Request: {'method': 'GET', 'path': '/api/exams/results/', 'status_code': 200, 'user': 'admin', 'duration_ms': 38.42}
+INFO 2026-02-24 14:07:44,686 log 7196 17012 "GET /api/exams/results/ HTTP/1.1" 200 96
+INFO 2026-02-24 14:08:09,323 log 7196 21328 "GET /students/ HTTP/1.1" 200 21556
+WARNING 2026-02-24 14:08:09,683 log 7196 21328 Not Found: /favicon.ico
+WARNING 2026-02-24 14:08:09,684 log 7196 21328 "GET /favicon.ico HTTP/1.1" 404 5170
+INFO 2026-02-24 14:08:14,611 log 7196 21328 "GET /teachers/ HTTP/1.1" 200 13131
+INFO 2026-02-24 14:08:19,038 log 7196 21328 "GET /classes/ HTTP/1.1" 200 8826
+ERROR 2026-02-24 14:08:21,054 log 7196 21328 Internal Server Error: /classes/7f743821-50fc-479c-91c3-f1851c6dfce8/update/
+Traceback (most recent call last):
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\core\handlers\base.py", line 221, in _get_response
+    response = response.render()
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1150, in render
+    output = self.filter_expression.resolve(context)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 815, in resolve
+    new_obj = func(obj, *arg_vals)
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\students\templatetags\custom_filters.py", line 11, in add_class
+    return field.as_widget(attrs={'class': class_name})
+           ^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'as_widget'
+ERROR 2026-02-24 14:08:21,083 log 7196 21328 "GET /classes/7f743821-50fc-479c-91c3-f1851c6dfce8/update/ HTTP/1.1" 500 160723
+INFO 2026-02-24 14:08:26,399 log 7196 21328 "GET /subjects/ HTTP/1.1" 200 11373
+INFO 2026-02-24 14:08:27,824 log 7196 21328 "GET /subjects/create/ HTTP/1.1" 200 7101
+ERROR 2026-02-24 14:08:47,498 log 7196 21328 Internal Server Error: /subjects/create/
+Traceback (most recent call last):
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\views\generic\base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\contrib\auth\mixins.py", line 136, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\views\generic\base.py", line 145, in dispatch
+    return handler(request, *args, **kwargs)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\views\generic\edit.py", line 182, in post
+    return super().post(request, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\views\generic\edit.py", line 151, in post
+    return self.form_valid(form)
+           ~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\subjects\views.py", line 32, in form_valid
+    self.save_related(form)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\subjects\views.py", line 43, in save_related
+    for class_obj in classes:
+                     ^^^^^^^
+TypeError: 'NoneType' object is not iterable
+ERROR 2026-02-24 14:08:47,504 log 7196 21328 "POST /subjects/create/ HTTP/1.1" 500 104055
+INFO 2026-02-24 14:08:51,618 log 7196 21328 "GET /subjects/ HTTP/1.1" 200 11373
+INFO 2026-02-24 14:08:53,267 log 7196 21328 "GET /timetables/ HTTP/1.1" 200 5965
+INFO 2026-02-24 14:08:57,276 log 7196 21328 "GET /timetables/?class_name=Class+8 HTTP/1.1" 200 27487
+INFO 2026-02-24 14:09:04,140 log 7196 21328 "GET /timetables/generate/ HTTP/1.1" 200 6292
+INFO 2026-02-24 14:09:06,688 log 7196 21328 "GET /timetables/ HTTP/1.1" 200 5965
+INFO 2026-02-24 14:09:08,063 log 7196 21328 "GET /timetables/generate/ HTTP/1.1" 200 6292
+ERROR 2026-02-24 14:09:11,581 log 7196 21328 Internal Server Error: /timetables/generate/
+Traceback (most recent call last):
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\views\generic\base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\contrib\auth\mixins.py", line 136, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\views\generic\base.py", line 145, in dispatch
+    return handler(request, *args, **kwargs)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\views\generic\base.py", line 229, in get
+    context = self.get_context_data(**kwargs)
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\time_tables\views.py", line 214, in get_context_data
+    t_var = model.NewIntVar(min(teacher_ids_list), max(teacher_ids_list),
+                            f"cls{cls.id}_{day}_slot{slot_index}_teacher")
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\ortools\sat\python\cp_model.py", line 221, in deprecated_func
+    return func(*args, **kwargs)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\ortools\sat\python\cp_model.py", line 351, in new_int_var
+    .with_domain(sorted_interval_list.Domain(lb, ub))
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: __init__(): incompatible constructor arguments. The following argument types are supported:
+    1. ortools.util.python.sorted_interval_list.Domain(arg0: int, arg1: int)
+
+Invoked with: UUID('10728839-0411-4335-a104-6f822332c8b2'), UUID('fe988194-b89f-459c-8f40-b7b84f21e19f')
+ERROR 2026-02-24 14:09:11,587 log 7196 21328 "GET /timetables/generate/?class_name=Class+9 HTTP/1.1" 500 117173
+INFO 2026-02-24 14:09:19,994 log 7196 21328 "GET /accounts/logout/ HTTP/1.1" 302 0
+INFO 2026-02-24 14:09:20,026 log 7196 21328 "GET /accounts/login/ HTTP/1.1" 200 6306
+INFO 2026-02-24 14:09:24,267 log 7196 21328 "GET /admin/ HTTP/1.1" 302 0
+INFO 2026-02-24 14:09:24,319 log 7196 21328 "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4084
+INFO 2026-02-24 14:09:24,376 log 7196 19984 "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 304 0
+INFO 2026-02-24 14:09:24,376 log 7196 21328 "GET /static/admin/css/dark_mode.css HTTP/1.1" 304 0
+INFO 2026-02-24 14:09:24,377 log 7196 8156 "GET /static/admin/css/base.css HTTP/1.1" 304 0
+INFO 2026-02-24 14:09:24,383 log 7196 21980 "GET /static/admin/js/theme.js HTTP/1.1" 304 0
+INFO 2026-02-24 14:09:24,384 log 7196 4004 "GET /static/admin/css/login.css HTTP/1.1" 304 0
+INFO 2026-02-24 14:09:24,388 log 7196 22904 "GET /static/admin/css/responsive.css HTTP/1.1" 304 0
+INFO 2026-02-24 14:09:24,499 log 7196 22904 "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 304 0
+INFO 2026-02-24 14:09:32,934 log 7196 22904 "POST /accounts/login/ HTTP/1.1" 302 0
+INFO 2026-02-24 14:09:32,961 log 7196 22904 "GET /students/ HTTP/1.1" 200 21842
+INFO 2026-02-24 14:09:39,071 log 7196 22904 "GET /students/91ee51fb-263a-49b3-974f-a9d44493757d/ HTTP/1.1" 200 5232
+INFO 2026-02-24 14:09:42,892 log 7196 22904 "GET /students/ HTTP/1.1" 200 21556
+INFO 2026-02-24 14:09:48,299 log 7196 22904 "GET /students/?page=5 HTTP/1.1" 200 21539
+INFO 2026-02-24 14:10:39,456 middleware 7196 17012 API Request: {'method': 'POST', 'path': '/api/auth/login/', 'status_code': 200, 'user': 'anonymous', 'duration_ms': 655.11}
+INFO 2026-02-24 14:10:39,458 log 7196 17012 "POST /api/auth/login/ HTTP/1.1" 200 626
+INFO 2026-02-24 14:10:39,491 middleware 7196 17012 API Request: {'method': 'GET', 'path': '/api/users/me/', 'status_code': 200, 'user': 'admin', 'duration_ms': 24.77}
+INFO 2026-02-24 14:10:39,492 log 7196 17012 "GET /api/users/me/ HTTP/1.1" 200 302
+WARNING 2026-02-24 14:10:39,536 middleware 7196 17012 API Warning 404: {'method': 'GET', 'path': '/api/time_tables/timetables/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 17.04}
+WARNING 2026-02-24 14:10:39,545 middleware 7196 22760 API Warning 404: {'method': 'GET', 'path': '/api/attendance/attendance/', 'status_code': 404, 'user': 'anonymous', 'duration_ms': 19.97}
+WARNING 2026-02-24 14:10:39,546 log 7196 17012 Not Found: /api/time_tables/timetables/
+WARNING 2026-02-24 14:10:39,547 log 7196 22760 Not Found: /api/attendance/attendance/
+WARNING 2026-02-24 14:10:39,548 log 7196 17012 "GET /api/time_tables/timetables/ HTTP/1.1" 404 5218
+WARNING 2026-02-24 14:10:39,548 log 7196 22760 "GET /api/attendance/attendance/ HTTP/1.1" 404 7393
+INFO 2026-02-24 14:10:39,577 middleware 7196 18220 API Request: {'method': 'GET', 'path': '/api/exams/results/', 'status_code': 200, 'user': 'admin', 'duration_ms': 56.32}
+INFO 2026-02-24 14:10:39,579 log 7196 18220 "GET /api/exams/results/ HTTP/1.1" 200 96
+INFO 2026-02-24 14:10:45,055 log 7196 22904 "GET /students/?name= HTTP/1.1" 200 21556
+INFO 2026-02-24 14:10:46,949 log 7196 22904 "GET /students/?name= HTTP/1.1" 200 21556
+INFO 2026-02-24 14:10:51,310 log 7196 22904 "GET /students/?name=a HTTP/1.1" 200 21571
+INFO 2026-02-24 14:10:59,593 log 7196 22904 "GET /students/?name=melissa HTTP/1.1" 200 8721
+INFO 2026-02-24 14:11:02,773 log 7196 22904 "GET /students/ HTTP/1.1" 200 21556
+INFO 2026-02-24 14:11:03,562 log 7196 22904 "GET /teachers/ HTTP/1.1" 200 13131
+ERROR 2026-02-24 14:11:05,363 log 7196 22904 Internal Server Error: /teachers/add/
+Traceback (most recent call last):
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\core\handlers\base.py", line 221, in _get_response
+    response = response.render()
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1150, in render
+    output = self.filter_expression.resolve(context)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 815, in resolve
+    new_obj = func(obj, *arg_vals)
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\students\templatetags\custom_filters.py", line 11, in add_class
+    return field.as_widget(attrs={'class': class_name})
+           ^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'as_widget'
+ERROR 2026-02-24 14:11:05,378 log 7196 22904 "GET /teachers/add/ HTTP/1.1" 500 161361
+ERROR 2026-02-24 14:11:19,575 log 7196 22904 Internal Server Error: /teachers/26d51f6c-27d5-421f-bec7-310a4ddef974/update/
+Traceback (most recent call last):
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\core\handlers\base.py", line 221, in _get_response
+    response = response.render()
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1150, in render
+    output = self.filter_expression.resolve(context)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 815, in resolve
+    new_obj = func(obj, *arg_vals)
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\students\templatetags\custom_filters.py", line 11, in add_class
+    return field.as_widget(attrs={'class': class_name})
+           ^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'as_widget'
+ERROR 2026-02-24 14:11:19,578 log 7196 22904 "GET /teachers/26d51f6c-27d5-421f-bec7-310a4ddef974/update/ HTTP/1.1" 500 163648
+INFO 2026-02-24 14:11:23,124 log 7196 22904 "GET /classes/ HTTP/1.1" 200 8826
+INFO 2026-02-24 14:11:25,512 log 7196 22904 "GET /classes/7f743821-50fc-479c-91c3-f1851c6dfce8/delete/ HTTP/1.1" 200 4906
+INFO 2026-02-24 14:11:26,990 log 7196 22904 "GET /classes/ HTTP/1.1" 200 8826
+ERROR 2026-02-24 14:11:28,372 log 7196 22904 Internal Server Error: /classes/7f743821-50fc-479c-91c3-f1851c6dfce8/update/
+Traceback (most recent call last):
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\core\handlers\base.py", line 221, in _get_response
+    response = response.render()
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\loader_tags.py", line 160, in render
+    return compiled_parent._render(context)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\loader_tags.py", line 66, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 1150, in render
+    output = self.filter_expression.resolve(context)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\template\base.py", line 815, in resolve
+    new_obj = func(obj, *arg_vals)
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\students\templatetags\custom_filters.py", line 11, in add_class
+    return field.as_widget(attrs={'class': class_name})
+           ^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'as_widget'
+ERROR 2026-02-24 14:11:28,376 log 7196 22904 "GET /classes/7f743821-50fc-479c-91c3-f1851c6dfce8/update/ HTTP/1.1" 500 160723
+INFO 2026-02-24 14:11:43,684 log 7196 22904 "GET /timetables/generate/ HTTP/1.1" 200 6292
+ERROR 2026-02-24 14:11:45,245 log 7196 22904 Internal Server Error: /timetables/generate/
+Traceback (most recent call last):
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\views\generic\base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\contrib\auth\mixins.py", line 136, in dispatch
+    return super().dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\views\generic\base.py", line 145, in dispatch
+    return handler(request, *args, **kwargs)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\django\views\generic\base.py", line 229, in get
+    context = self.get_context_data(**kwargs)
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\time_tables\views.py", line 214, in get_context_data
+    t_var = model.NewIntVar(min(teacher_ids_list), max(teacher_ids_list),
+                            f"cls{cls.id}_{day}_slot{slot_index}_teacher")
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\ortools\sat\python\cp_model.py", line 221, in deprecated_func
+    return func(*args, **kwargs)
+  File "C:\Users\jadav\AppData\Roaming\Python\Python313\site-packages\ortools\sat\python\cp_model.py", line 351, in new_int_var
+    .with_domain(sorted_interval_list.Domain(lb, ub))
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: __init__(): incompatible constructor arguments. The following argument types are supported:
+    1. ortools.util.python.sorted_interval_list.Domain(arg0: int, arg1: int)
+
+Invoked with: UUID('10728839-0411-4335-a104-6f822332c8b2'), UUID('fe988194-b89f-459c-8f40-b7b84f21e19f')
+ERROR 2026-02-24 14:11:45,249 log 7196 22904 "GET /timetables/generate/?class_name=Class+10 HTTP/1.1" 500 117185
+INFO 2026-02-24 14:16:50,580 autoreload 7196 11792 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\students\templatetags\custom_filters.py changed, reloading.
+INFO 2026-02-24 14:16:51,004 autoreload 3632 5548 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\students\templatetags\custom_filters.py changed, reloading.
+INFO 2026-02-24 14:16:51,119 autoreload 18680 5088 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\students\templatetags\custom_filters.py changed, reloading.
+INFO 2026-02-24 14:16:53,982 autoreload 21188 5620 Watching for file changes with StatReloader
+INFO 2026-02-24 14:16:54,231 autoreload 23828 21296 Watching for file changes with StatReloader
+INFO 2026-02-24 14:17:30,183 autoreload 19280 20380 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\time_tables\views.py changed, reloading.
+INFO 2026-02-24 14:17:30,243 autoreload 23828 21296 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\time_tables\views.py changed, reloading.
+INFO 2026-02-24 14:17:30,804 autoreload 21188 5620 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\time_tables\views.py changed, reloading.
+INFO 2026-02-24 14:17:31,761 autoreload 1244 20660 Watching for file changes with StatReloader
+
+INFO 2026-02-24 14:17:32,058 autoreload 19892 24292 Watching for file changes with StatReloader
+INFO 2026-02-24 14:26:09,976 autoreload 22360 14304 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\academics\api_views.py changed, reloading.
+INFO 2026-02-24 14:26:10,401 autoreload 19892 24292 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\academics\api_views.py changed, reloading.
+INFO 2026-02-24 14:26:10,643 autoreload 1244 20660 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\academics\api_views.py changed, reloading.
+INFO 2026-02-24 14:26:12,480 autoreload 11528 23928 Watching for file changes with StatReloader
+INFO 2026-02-24 14:26:12,652 autoreload 17072 23024 Watching for file changes with StatReloader
+INFO 2026-02-24 14:26:12,652 autoreload 7548 14636 Watching for file changes with StatReloader
+WARNING 2026-02-24 15:03:21,699 log 11528 19244 Not Found: /
+WARNING 2026-02-24 15:03:21,704 basehttp 11528 19244 "GET / HTTP/1.1" 404 5119
+WARNING 2026-02-24 15:03:30,356 log 11528 19244 Not Found: /accounts
+WARNING 2026-02-24 15:03:30,356 basehttp 11528 19244 "GET /accounts HTTP/1.1" 404 5161
+INFO 2026-02-24 15:03:35,214 basehttp 11528 19244 "GET /accounts/logout/ HTTP/1.1" 302 0
+INFO 2026-02-24 15:03:35,305 basehttp 11528 19244 "GET /accounts/login/ HTTP/1.1" 200 6306
+INFO 2026-02-24 15:03:45,861 basehttp 11528 19244 "POST /accounts/login/ HTTP/1.1" 302 0
+INFO 2026-02-24 15:03:45,911 basehttp 11528 19244 "GET /students/ HTTP/1.1" 200 21842
+INFO 2026-02-24 15:03:50,439 basehttp 11528 19244 "GET /students/91ee51fb-263a-49b3-974f-a9d44493757d/ HTTP/1.1" 200 5232
+INFO 2026-02-24 15:03:51,508 basehttp 11528 19244 "GET /students/ HTTP/1.1" 200 21556
+INFO 2026-02-24 15:03:56,894 basehttp 11528 19244 "GET /teachers/ HTTP/1.1" 200 13131
+INFO 2026-02-24 15:03:58,691 basehttp 11528 19244 "GET /teachers/add/ HTTP/1.1" 200 17644
+INFO 2026-02-24 15:04:09,853 basehttp 11528 19244 "GET /classes/ HTTP/1.1" 200 8826
+INFO 2026-02-24 15:04:11,368 basehttp 11528 19244 "GET /classes/create/ HTTP/1.1" 200 8319
+INFO 2026-02-24 15:04:28,558 basehttp 11528 19244 "GET /subjects/ HTTP/1.1" 200 11373
+INFO 2026-02-24 15:04:30,698 basehttp 11528 19244 "GET /subjects/create/ HTTP/1.1" 200 7101
+INFO 2026-02-24 15:04:33,686 basehttp 11528 19244 "GET /timetables/ HTTP/1.1" 200 5965
+INFO 2026-02-24 15:04:35,787 basehttp 11528 19244 "GET /timetables/?class_name=Class+10 HTTP/1.1" 200 28982
+INFO 2026-02-24 15:04:37,515 basehttp 11528 19244 "GET /timetables/generate/ HTTP/1.1" 200 6292
+INFO 2026-02-24 15:04:39,189 basehttp 11528 19244 "GET /timetables/generate/?class_name=Class+10 HTTP/1.1" 200 23751
+INFO 2026-02-24 15:04:50,170 basehttp 11528 19244 "GET /timetables/ HTTP/1.1" 200 5965
+INFO 2026-02-24 15:04:50,835 basehttp 11528 19244 "GET /timetables/generate/ HTTP/1.1" 200 6292
+INFO 2026-02-24 15:04:52,521 basehttp 11528 19244 "GET /admin/ HTTP/1.1" 200 22883
+INFO 2026-02-24 15:04:52,567 basehttp 11528 19244 "GET /static/admin/css/base.css HTTP/1.1" 304 0
+INFO 2026-02-24 15:04:52,574 basehttp 11528 2860 "GET /static/admin/css/dark_mode.css HTTP/1.1" 304 0
+INFO 2026-02-24 15:04:52,579 basehttp 11528 400 "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 304 0
+INFO 2026-02-24 15:04:52,586 basehttp 11528 10168 "GET /static/admin/css/dashboard.css HTTP/1.1" 304 0
+INFO 2026-02-24 15:04:52,587 basehttp 11528 23864 "GET /static/admin/css/responsive.css HTTP/1.1" 304 0
+INFO 2026-02-24 15:04:52,590 basehttp 11528 17604 "GET /static/admin/js/theme.js HTTP/1.1" 304 0
+INFO 2026-02-24 15:04:52,639 basehttp 11528 17604 "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 304 0
+INFO 2026-02-24 15:04:52,648 basehttp 11528 17604 "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 304 0
+INFO 2026-02-24 15:04:52,649 basehttp 11528 23864 "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 304 0
+WARNING 2026-02-24 15:04:55,668 log 11528 23864 Not Found: /
+WARNING 2026-02-24 15:04:55,673 basehttp 11528 23864 "GET / HTTP/1.1" 404 5119
+INFO 2026-02-24 15:05:03,458 basehttp 11528 23864 "GET /teachers/ HTTP/1.1" 200 13131
+INFO 2026-02-24 15:05:13,187 basehttp 11528 23864 "GET /students/ HTTP/1.1" 200 21556
+INFO 2026-02-24 15:05:14,685 basehttp 11528 23864 "GET /students/91ee51fb-263a-49b3-974f-a9d44493757d/ HTTP/1.1" 200 5232
+INFO 2026-02-24 15:05:20,430 basehttp 11528 23864 "GET /accounts/logout/ HTTP/1.1" 302 0
+INFO 2026-02-24 15:05:20,446 basehttp 11528 23864 "GET /accounts/login/ HTTP/1.1" 200 6306
+INFO 2026-02-24 15:05:28,806 basehttp 11528 23864 "POST /accounts/login/ HTTP/1.1" 302 0
+WARNING 2026-02-24 15:05:28,815 mixins 11528 23864 Unauthorized access: ysantos4780 (STUDENT) tried to access /students/
+WARNING 2026-02-24 15:05:28,820 log 11528 23864 Forbidden: /students/
+WARNING 2026-02-24 15:05:28,820 basehttp 11528 23864 "GET /students/ HTTP/1.1" 403 70
+WARNING 2026-02-24 15:05:35,115 log 11528 23864 Not Found: /
+WARNING 2026-02-24 15:05:35,115 basehttp 11528 23864 "GET / HTTP/1.1" 404 5119
+WARNING 2026-02-24 15:05:43,975 mixins 11528 23864 Unauthorized access: ysantos4780 (STUDENT) tried to access /timetables/
+WARNING 2026-02-24 15:05:43,986 log 11528 23864 Forbidden: /timetables/
+WARNING 2026-02-24 15:05:43,991 basehttp 11528 23864 "GET /timetables/ HTTP/1.1" 403 70
+WARNING 2026-02-24 15:06:08,559 mixins 11528 23864 Unauthorized access: ysantos4780 (STUDENT) tried to access /subjects/create/
+WARNING 2026-02-24 15:06:08,576 log 11528 23864 Forbidden: /subjects/create/
+WARNING 2026-02-24 15:06:08,577 basehttp 11528 23864 "GET /subjects/create/ HTTP/1.1" 403 70
+WARNING 2026-02-24 15:06:13,028 mixins 11528 23864 Unauthorized access: ysantos4780 (STUDENT) tried to access /subjects/
+WARNING 2026-02-24 15:06:13,035 log 11528 23864 Forbidden: /subjects/
+WARNING 2026-02-24 15:06:13,035 basehttp 11528 23864 "GET /subjects/ HTTP/1.1" 403 70
+INFO 2026-02-24 15:06:33,844 middleware 11528 24248 API Request: {'method': 'GET', 'path': '/api/users/me/', 'status_code': 200, 'user': 'admin', 'duration_ms': 168.68}
+INFO 2026-02-24 15:06:33,846 basehttp 11528 24248 "GET /api/users/me/ HTTP/1.1" 200 302
+INFO 2026-02-24 15:06:33,935 basehttp 11528 24248 "OPTIONS /api/timetables/schedules/ HTTP/1.1" 200 0
+INFO 2026-02-24 15:06:33,941 basehttp 11528 6216 "OPTIONS /api/attendance/records/ HTTP/1.1" 200 0
+INFO 2026-02-24 15:06:33,988 middleware 11528 16584 API Request: {'method': 'GET', 'path': '/api/exams/results/', 'status_code': 200, 'user': 'admin', 'duration_ms': 45.17}
+INFO 2026-02-24 15:06:33,990 basehttp 11528 16584 "GET /api/exams/results/ HTTP/1.1" 200 96
+ERROR 2026-02-24 15:06:33,992 exceptions 11528 6216 Unhandled Exception: 'Meta.fields' must not contain non-model field names: class_model
+Traceback (most recent call last):
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\rest_framework\mixins.py", line 38, in list
+    queryset = self.filter_queryset(self.get_queryset())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\rest_framework\generics.py", line 154, in filter_queryset
+    queryset = backend().filter_queryset(self.request, queryset, self)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\django_filters\rest_framework\backends.py", line 66, in filter_queryset
+    filterset = self.get_filterset(request, queryset, view)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\django_filters\rest_framework\backends.py", line 18, in get_filterset
+    filterset_class = self.get_filterset_class(view, queryset)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\django_filters\rest_framework\backends.py", line 49, in get_filterset_class
+    class AutoFilterSet(self.filterset_base):
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\django_filters\filterset.py", line 82, in __new__
+    new_class.base_filters = new_class.get_filters()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\django_filters\filterset.py", line 371, in get_filters
+    raise TypeError(
+TypeError: 'Meta.fields' must not contain non-model field names: class_model
+ERROR 2026-02-24 15:06:34,000 middleware 11528 6216 API Error 500: {'method': 'GET', 'path': '/api/timetables/schedules/', 'status_code': 500, 'user': 'admin', 'duration_ms': 55.17}
+ERROR 2026-02-24 15:06:34,000 log 11528 6216 Internal Server Error: /api/timetables/schedules/
+ERROR 2026-02-24 15:06:34,001 basehttp 11528 6216 "GET /api/timetables/schedules/ HTTP/1.1" 500 74
+INFO 2026-02-24 15:06:34,010 middleware 11528 24248 API Request: {'method': 'GET', 'path': '/api/attendance/records/', 'status_code': 200, 'user': 'admin', 'duration_ms': 62.49}
+INFO 2026-02-24 15:06:34,014 basehttp 11528 24248 "GET /api/attendance/records/ HTTP/1.1" 200 10867
+INFO 2026-02-24 15:06:54,651 basehttp 11528 24248 "OPTIONS /api/fees/payments/ HTTP/1.1" 200 0
+INFO 2026-02-24 15:06:54,671 middleware 11528 24248 API Request: {'method': 'GET', 'path': '/api/fees/payments/', 'status_code': 200, 'user': 'admin', 'duration_ms': 17.41}
+INFO 2026-02-24 15:06:54,673 basehttp 11528 24248 "GET /api/fees/payments/ HTTP/1.1" 200 96
+INFO 2026-02-24 15:06:59,559 middleware 11528 24248 API Request: {'method': 'GET', 'path': '/api/fees/payments/', 'status_code': 200, 'user': 'admin', 'duration_ms': 16.35}
+INFO 2026-02-24 15:06:59,561 basehttp 11528 24248 "GET /api/fees/payments/ HTTP/1.1" 200 96
+INFO 2026-02-24 15:07:02,149 middleware 11528 24248 API Request: {'method': 'GET', 'path': '/api/fees/payments/', 'status_code': 200, 'user': 'admin', 'duration_ms': 20.21}
+INFO 2026-02-24 15:07:02,151 basehttp 11528 24248 "GET /api/fees/payments/ HTTP/1.1" 200 96
+INFO 2026-02-24 15:07:04,730 middleware 11528 24248 API Request: {'method': 'GET', 'path': '/api/users/me/', 'status_code': 200, 'user': 'admin', 'duration_ms': 14.42}
+INFO 2026-02-24 15:07:04,732 basehttp 11528 24248 "GET /api/users/me/ HTTP/1.1" 200 302
+ERROR 2026-02-24 15:07:04,820 exceptions 11528 24248 Unhandled Exception: 'Meta.fields' must not contain non-model field names: class_model
+Traceback (most recent call last):
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\rest_framework\mixins.py", line 38, in list
+    queryset = self.filter_queryset(self.get_queryset())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\rest_framework\generics.py", line 154, in filter_queryset
+    queryset = backend().filter_queryset(self.request, queryset, self)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\django_filters\rest_framework\backends.py", line 66, in filter_queryset
+    filterset = self.get_filterset(request, queryset, view)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\django_filters\rest_framework\backends.py", line 18, in get_filterset
+    filterset_class = self.get_filterset_class(view, queryset)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\django_filters\rest_framework\backends.py", line 49, in get_filterset_class
+    class AutoFilterSet(self.filterset_base):
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\django_filters\filterset.py", line 82, in __new__
+    new_class.base_filters = new_class.get_filters()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\django_filters\filterset.py", line 371, in get_filters
+    raise TypeError(
+TypeError: 'Meta.fields' must not contain non-model field names: class_model
+ERROR 2026-02-24 15:07:04,825 middleware 11528 24248 API Error 500: {'method': 'GET', 'path': '/api/timetables/schedules/', 'status_code': 500, 'user': 'admin', 'duration_ms': 22.43}
+INFO 2026-02-24 15:07:04,833 middleware 11528 6216 API Request: {'method': 'GET', 'path': '/api/exams/results/', 'status_code': 200, 'user': 'admin', 'duration_ms': 28.59}
+ERROR 2026-02-24 15:07:04,836 log 11528 24248 Internal Server Error: /api/timetables/schedules/
+INFO 2026-02-24 15:07:04,838 basehttp 11528 6216 "GET /api/exams/results/ HTTP/1.1" 200 96
+ERROR 2026-02-24 15:07:04,838 basehttp 11528 24248 "GET /api/timetables/schedules/ HTTP/1.1" 500 74
+INFO 2026-02-24 15:07:04,854 middleware 11528 16584 API Request: {'method': 'GET', 'path': '/api/attendance/records/', 'status_code': 200, 'user': 'admin', 'duration_ms': 47.07}
+INFO 2026-02-24 15:07:04,855 basehttp 11528 16584 "GET /api/attendance/records/ HTTP/1.1" 200 10867
+ERROR 2026-02-24 15:07:27,043 exceptions 11528 16584 Unhandled Exception: 'Meta.fields' must not contain non-model field names: class_model
+Traceback (most recent call last):
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\rest_framework\mixins.py", line 38, in list
+    queryset = self.filter_queryset(self.get_queryset())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\rest_framework\generics.py", line 154, in filter_queryset
+    queryset = backend().filter_queryset(self.request, queryset, self)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\django_filters\rest_framework\backends.py", line 66, in filter_queryset
+    filterset = self.get_filterset(request, queryset, view)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\django_filters\rest_framework\backends.py", line 18, in get_filterset
+    filterset_class = self.get_filterset_class(view, queryset)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\django_filters\rest_framework\backends.py", line 49, in get_filterset_class
+    class AutoFilterSet(self.filterset_base):
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\django_filters\filterset.py", line 82, in __new__
+    new_class.base_filters = new_class.get_filters()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\django_filters\filterset.py", line 371, in get_filters
+    raise TypeError(
+TypeError: 'Meta.fields' must not contain non-model field names: class_model
+INFO 2026-02-24 15:07:27,044 middleware 11528 24248 API Request: {'method': 'GET', 'path': '/api/exams/results/', 'status_code': 200, 'user': 'admin', 'duration_ms': 20.24}
+ERROR 2026-02-24 15:07:27,044 middleware 11528 16584 API Error 500: {'method': 'GET', 'path': '/api/timetables/schedules/', 'status_code': 500, 'user': 'admin', 'duration_ms': 20.24}
+ERROR 2026-02-24 15:07:27,044 log 11528 16584 Internal Server Error: /api/timetables/schedules/
+INFO 2026-02-24 15:07:27,044 basehttp 11528 24248 "GET /api/exams/results/ HTTP/1.1" 200 96
+ERROR 2026-02-24 15:07:27,044 basehttp 11528 16584 "GET /api/timetables/schedules/ HTTP/1.1" 500 74
+INFO 2026-02-24 15:07:27,055 middleware 11528 6216 API Request: {'method': 'GET', 'path': '/api/attendance/records/', 'status_code': 200, 'user': 'admin', 'duration_ms': 26.43}
+INFO 2026-02-24 15:07:27,058 basehttp 11528 6216 "GET /api/attendance/records/ HTTP/1.1" 200 10867
+INFO 2026-02-24 15:07:32,293 basehttp 11528 16584 "OPTIONS /api/assignments/assignments/ HTTP/1.1" 200 0
+INFO 2026-02-24 15:07:32,293 basehttp 11528 6216 "OPTIONS /api/academics/classes/ HTTP/1.1" 200 0
+ERROR 2026-02-24 15:07:32,297 exceptions 11528 24248 Unhandled Exception: 'Meta.fields' must not contain non-model field names: class_model
+Traceback (most recent call last):
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\rest_framework\mixins.py", line 38, in list
+    queryset = self.filter_queryset(self.get_queryset())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\rest_framework\generics.py", line 154, in filter_queryset
+    queryset = backend().filter_queryset(self.request, queryset, self)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\django_filters\rest_framework\backends.py", line 66, in filter_queryset
+    filterset = self.get_filterset(request, queryset, view)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\django_filters\rest_framework\backends.py", line 18, in get_filterset
+    filterset_class = self.get_filterset_class(view, queryset)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\django_filters\rest_framework\backends.py", line 49, in get_filterset_class
+    class AutoFilterSet(self.filterset_base):
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\django_filters\filterset.py", line 82, in __new__
+    new_class.base_filters = new_class.get_filters()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\django_filters\filterset.py", line 371, in get_filters
+    raise TypeError(
+TypeError: 'Meta.fields' must not contain non-model field names: class_model
+ERROR 2026-02-24 15:07:32,305 middleware 11528 24248 API Error 500: {'method': 'GET', 'path': '/api/timetables/schedules/', 'status_code': 500, 'user': 'admin', 'duration_ms': 13.63}
+ERROR 2026-02-24 15:07:32,306 log 11528 24248 Internal Server Error: /api/timetables/schedules/
+ERROR 2026-02-24 15:07:32,306 basehttp 11528 24248 "GET /api/timetables/schedules/ HTTP/1.1" 500 74
+INFO 2026-02-24 15:07:32,315 middleware 11528 6216 API Request: {'method': 'GET', 'path': '/api/assignments/assignments/', 'status_code': 200, 'user': 'admin', 'duration_ms': 19.76}
+INFO 2026-02-24 15:07:32,316 basehttp 11528 6216 "GET /api/assignments/assignments/ HTTP/1.1" 200 96
+INFO 2026-02-24 15:07:32,324 middleware 11528 16584 API Request: {'method': 'GET', 'path': '/api/academics/classes/', 'status_code': 200, 'user': 'admin', 'duration_ms': 27.3}
+INFO 2026-02-24 15:07:32,324 basehttp 11528 16584 "GET /api/academics/classes/ HTTP/1.1" 200 2486
+INFO 2026-02-24 15:07:38,353 basehttp 11528 6216 "OPTIONS /api/teachers/profiles/ HTTP/1.1" 200 0
+INFO 2026-02-24 15:07:38,353 basehttp 11528 16584 "OPTIONS /api/students/profiles/ HTTP/1.1" 200 0
+WARNING 2026-02-24 15:07:38,367 middleware 11528 16584 API Warning 403: {'method': 'GET', 'path': '/api/teachers/profiles/', 'status_code': 403, 'user': 'admin', 'duration_ms': 12.31}
+WARNING 2026-02-24 15:07:38,367 log 11528 16584 Forbidden: /api/teachers/profiles/
+WARNING 2026-02-24 15:07:38,367 basehttp 11528 16584 "GET /api/teachers/profiles/ HTTP/1.1" 403 90
+INFO 2026-02-24 15:07:38,376 middleware 11528 3516 API Request: {'method': 'GET', 'path': '/api/fees/payments/', 'status_code': 200, 'user': 'admin', 'duration_ms': 21.48}
+INFO 2026-02-24 15:07:38,381 basehttp 11528 3516 "GET /api/fees/payments/ HTTP/1.1" 200 96
+INFO 2026-02-24 15:07:38,386 middleware 11528 24248 API Request: {'method': 'GET', 'path': '/api/academics/classes/', 'status_code': 200, 'user': 'admin', 'duration_ms': 36.77}
+INFO 2026-02-24 15:07:38,387 basehttp 11528 24248 "GET /api/academics/classes/ HTTP/1.1" 200 2486
+WARNING 2026-02-24 15:07:38,389 middleware 11528 6216 API Warning 403: {'method': 'GET', 'path': '/api/students/profiles/', 'status_code': 403, 'user': 'admin', 'duration_ms': 33.93}
+WARNING 2026-02-24 15:07:38,389 log 11528 6216 Forbidden: /api/students/profiles/
+WARNING 2026-02-24 15:07:38,391 basehttp 11528 6216 "GET /api/students/profiles/ HTTP/1.1" 403 90
+INFO 2026-02-24 15:07:38,424 middleware 11528 22344 API Request: {'method': 'GET', 'path': '/api/attendance/records/', 'status_code': 200, 'user': 'admin', 'duration_ms': 63.69}
+INFO 2026-02-24 15:07:38,424 basehttp 11528 22344 "GET /api/attendance/records/ HTTP/1.1" 200 10867
+WARNING 2026-02-24 15:07:39,630 middleware 11528 6216 API Warning 403: {'method': 'GET', 'path': '/api/teachers/profiles/', 'status_code': 403, 'user': 'admin', 'duration_ms': 15.11}
+WARNING 2026-02-24 15:07:39,636 middleware 11528 22344 API Warning 403: {'method': 'GET', 'path': '/api/students/profiles/', 'status_code': 403, 'user': 'admin', 'duration_ms': 24.69}
+INFO 2026-02-24 15:07:39,639 middleware 11528 3516 API Request: {'method': 'GET', 'path': '/api/fees/payments/', 'status_code': 200, 'user': 'admin', 'duration_ms': 21.75}
+WARNING 2026-02-24 15:07:39,639 log 11528 6216 Forbidden: /api/teachers/profiles/
+WARNING 2026-02-24 15:07:39,640 log 11528 22344 Forbidden: /api/students/profiles/
+WARNING 2026-02-24 15:07:39,650 basehttp 11528 6216 "GET /api/teachers/profiles/ HTTP/1.1" 403 90
+INFO 2026-02-24 15:07:39,651 basehttp 11528 3516 "GET /api/fees/payments/ HTTP/1.1" 200 96
+WARNING 2026-02-24 15:07:39,651 basehttp 11528 22344 "GET /api/students/profiles/ HTTP/1.1" 403 90
+INFO 2026-02-24 15:07:39,658 middleware 11528 24248 API Request: {'method': 'GET', 'path': '/api/academics/classes/', 'status_code': 200, 'user': 'admin', 'duration_ms': 43.48}
+INFO 2026-02-24 15:07:39,672 basehttp 11528 24248 "GET /api/academics/classes/ HTTP/1.1" 200 2486
+INFO 2026-02-24 15:07:39,674 middleware 11528 16584 API Request: {'method': 'GET', 'path': '/api/attendance/records/', 'status_code': 200, 'user': 'admin', 'duration_ms': 54.47}
+INFO 2026-02-24 15:07:39,678 basehttp 11528 16584 "GET /api/attendance/records/ HTTP/1.1" 200 10867
+INFO 2026-02-24 15:07:45,937 middleware 11528 16584 API Request: {'method': 'GET', 'path': '/api/users/me/', 'status_code': 200, 'user': 'admin', 'duration_ms': 10.59}
+INFO 2026-02-24 15:07:45,942 basehttp 11528 16584 "GET /api/users/me/ HTTP/1.1" 200 302
+ERROR 2026-02-24 15:07:46,000 exceptions 11528 16584 Unhandled Exception: 'Meta.fields' must not contain non-model field names: class_model
+Traceback (most recent call last):
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\rest_framework\mixins.py", line 38, in list
+    queryset = self.filter_queryset(self.get_queryset())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\rest_framework\generics.py", line 154, in filter_queryset
+    queryset = backend().filter_queryset(self.request, queryset, self)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\django_filters\rest_framework\backends.py", line 66, in filter_queryset
+    filterset = self.get_filterset(request, queryset, view)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\django_filters\rest_framework\backends.py", line 18, in get_filterset
+    filterset_class = self.get_filterset_class(view, queryset)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\django_filters\rest_framework\backends.py", line 49, in get_filterset_class
+    class AutoFilterSet(self.filterset_base):
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\django_filters\filterset.py", line 82, in __new__
+    new_class.base_filters = new_class.get_filters()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\django_filters\filterset.py", line 371, in get_filters
+    raise TypeError(
+TypeError: 'Meta.fields' must not contain non-model field names: class_model
+ERROR 2026-02-24 15:07:46,004 middleware 11528 16584 API Error 500: {'method': 'GET', 'path': '/api/timetables/schedules/', 'status_code': 500, 'user': 'admin', 'duration_ms': 27.63}
+ERROR 2026-02-24 15:07:46,006 log 11528 16584 Internal Server Error: /api/timetables/schedules/
+INFO 2026-02-24 15:07:46,020 middleware 11528 24248 API Request: {'method': 'GET', 'path': '/api/exams/results/', 'status_code': 200, 'user': 'admin', 'duration_ms': 41.54}
+ERROR 2026-02-24 15:07:46,025 basehttp 11528 16584 "GET /api/timetables/schedules/ HTTP/1.1" 500 74
+INFO 2026-02-24 15:07:46,026 basehttp 11528 24248 "GET /api/exams/results/ HTTP/1.1" 200 96
+INFO 2026-02-24 15:07:46,037 middleware 11528 3516 API Request: {'method': 'GET', 'path': '/api/attendance/records/', 'status_code': 200, 'user': 'admin', 'duration_ms': 53.06}
+INFO 2026-02-24 15:07:46,039 basehttp 11528 3516 "GET /api/attendance/records/ HTTP/1.1" 200 10867
+INFO 2026-02-24 15:08:14,433 middleware 11528 3516 API Request: {'method': 'POST', 'path': '/api/auth/login/', 'status_code': 200, 'user': 'anonymous', 'duration_ms': 475.0}
+INFO 2026-02-24 15:08:14,433 basehttp 11528 3516 "POST /api/auth/login/ HTTP/1.1" 200 626
+INFO 2026-02-24 15:08:14,444 middleware 11528 3516 API Request: {'method': 'GET', 'path': '/api/users/me/', 'status_code': 200, 'user': 'admin', 'duration_ms': 4.24}
+INFO 2026-02-24 15:08:14,446 basehttp 11528 3516 "GET /api/users/me/ HTTP/1.1" 200 302
+ERROR 2026-02-24 15:08:14,482 exceptions 11528 3516 Unhandled Exception: 'Meta.fields' must not contain non-model field names: class_model
+Traceback (most recent call last):
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\rest_framework\mixins.py", line 38, in list
+    queryset = self.filter_queryset(self.get_queryset())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\rest_framework\generics.py", line 154, in filter_queryset
+    queryset = backend().filter_queryset(self.request, queryset, self)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\django_filters\rest_framework\backends.py", line 66, in filter_queryset
+    filterset = self.get_filterset(request, queryset, view)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\django_filters\rest_framework\backends.py", line 18, in get_filterset
+    filterset_class = self.get_filterset_class(view, queryset)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\django_filters\rest_framework\backends.py", line 49, in get_filterset_class
+    class AutoFilterSet(self.filterset_base):
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\django_filters\filterset.py", line 82, in __new__
+    new_class.base_filters = new_class.get_filters()
+                             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jadav\Coding\DJANGO\school_management_system\myenv\Lib\site-packages\django_filters\filterset.py", line 371, in get_filters
+    raise TypeError(
+TypeError: 'Meta.fields' must not contain non-model field names: class_model
+INFO 2026-02-24 15:08:14,491 middleware 11528 24248 API Request: {'method': 'GET', 'path': '/api/exams/results/', 'status_code': 200, 'user': 'admin', 'duration_ms': 19.47}
+ERROR 2026-02-24 15:08:14,491 middleware 11528 3516 API Error 500: {'method': 'GET', 'path': '/api/timetables/schedules/', 'status_code': 500, 'user': 'admin', 'duration_ms': 22.08}
+ERROR 2026-02-24 15:08:14,497 log 11528 3516 Internal Server Error: /api/timetables/schedules/
+INFO 2026-02-24 15:08:14,498 basehttp 11528 24248 "GET /api/exams/results/ HTTP/1.1" 200 96
+ERROR 2026-02-24 15:08:14,498 basehttp 11528 3516 "GET /api/timetables/schedules/ HTTP/1.1" 500 74
+INFO 2026-02-24 15:08:14,520 middleware 11528 16584 API Request: {'method': 'GET', 'path': '/api/attendance/records/', 'status_code': 200, 'user': 'admin', 'duration_ms': 47.16}
+INFO 2026-02-24 15:08:14,521 basehttp 11528 16584 "GET /api/attendance/records/ HTTP/1.1" 200 10867
+INFO 2026-02-24 15:46:54,521 autoreload 17072 23024 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\school_management\urls.py changed, reloading.
+INFO 2026-02-24 15:46:54,521 autoreload 7548 14636 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\school_management\urls.py changed, reloading.
+INFO 2026-02-24 15:46:55,061 autoreload 11528 23928 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\school_management\urls.py changed, reloading.
+INFO 2026-02-24 15:46:57,713 autoreload 23976 21696 Watching for file changes with StatReloader
+INFO 2026-02-24 15:46:57,713 autoreload 20448 20932 Watching for file changes with StatReloader
+INFO 2026-02-24 15:46:57,870 autoreload 17516 23100 Watching for file changes with StatReloader
+INFO 2026-02-24 15:47:26,075 autoreload 20448 20932 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\school_management\settings.py changed, reloading.
+INFO 2026-02-24 15:47:26,082 autoreload 23976 21696 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\school_management\settings.py changed, reloading.
+INFO 2026-02-24 15:47:26,207 autoreload 17516 23100 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\school_management\settings.py changed, reloading.
+INFO 2026-02-24 15:47:27,062 autoreload 9936 7268 Watching for file changes with StatReloader
+INFO 2026-02-24 15:47:27,063 autoreload 22664 22468 Watching for file changes with StatReloader
+INFO 2026-02-24 15:47:27,073 autoreload 23332 23276 Watching for file changes with StatReloader
+INFO 2026-02-24 15:47:54,198 autoreload 22664 22468 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\accounts\api_urls.py changed, reloading.
+INFO 2026-02-24 15:47:54,224 autoreload 9936 7268 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\accounts\api_urls.py changed, reloading.
+INFO 2026-02-24 15:47:55,073 autoreload 23332 23276 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\accounts\api_urls.py changed, reloading.
+INFO 2026-02-24 15:47:55,075 autoreload 20772 13544 Watching for file changes with StatReloader
+INFO 2026-02-24 15:47:55,075 autoreload 23860 7728 Watching for file changes with StatReloader
+INFO 2026-02-24 15:47:55,909 autoreload 13972 24084 Watching for file changes with StatReloader
+INFO 2026-02-24 15:48:30,072 autoreload 13972 24084 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\time_tables\serializers.py changed, reloading.
+INFO 2026-02-24 15:48:30,349 autoreload 20772 13544 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\time_tables\serializers.py changed, reloading.
+INFO 2026-02-24 15:48:30,364 autoreload 23860 7728 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\time_tables\serializers.py changed, reloading.
+INFO 2026-02-24 15:48:31,015 autoreload 2128 4852 Watching for file changes with StatReloader
+INFO 2026-02-24 15:48:31,429 autoreload 20656 21668 Watching for file changes with StatReloader
+INFO 2026-02-24 15:48:31,429 autoreload 11328 24364 Watching for file changes with StatReloader
+INFO 2026-02-24 15:49:41,028 autoreload 11328 24364 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\time_tables\api_views.py changed, reloading.
+INFO 2026-02-24 15:49:41,043 autoreload 20656 21668 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\time_tables\api_views.py changed, reloading.
+INFO 2026-02-24 15:49:41,454 autoreload 2128 4852 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\time_tables\api_views.py changed, reloading.
+INFO 2026-02-24 15:49:42,128 autoreload 2516 21120 Watching for file changes with StatReloader
+INFO 2026-02-24 15:49:42,129 autoreload 4460 21252 Watching for file changes with StatReloader
+INFO 2026-02-24 15:49:42,357 autoreload 22520 18144 Watching for file changes with StatReloader
+INFO 2026-02-24 15:50:05,251 autoreload 22520 18144 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\time_tables\api_urls.py changed, reloading.
+INFO 2026-02-24 15:50:05,981 autoreload 22000 19844 Watching for file changes with StatReloader
+INFO 2026-02-24 15:50:05,999 autoreload 2516 21120 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\time_tables\api_urls.py changed, reloading.
+INFO 2026-02-24 15:50:06,098 autoreload 4460 21252 C:\Users\jadav\Coding\DJANGO\school_management_system\BACKEND\time_tables\api_urls.py changed, reloading.
+INFO 2026-02-24 15:50:06,916 autoreload 10540 23032 Watching for file changes with StatReloader
+INFO 2026-02-24 15:50:06,963 autoreload 9736 15848 Watching for file changes with StatReloader
+WARNING 2026-02-24 16:02:30,251 log 22000 16192 Not Found: /
+WARNING 2026-02-24 16:02:30,256 basehttp 22000 16192 "GET / HTTP/1.1" 404 4052
+WARNING 2026-02-24 16:02:30,338 log 22000 16192 Not Found: /favicon.ico
+WARNING 2026-02-24 16:02:30,338 basehttp 22000 16192 "GET /favicon.ico HTTP/1.1" 404 4103
+INFO 2026-02-24 16:02:51,430 basehttp 22000 8788 "OPTIONS /api/auth/login/ HTTP/1.1" 200 0
+INFO 2026-02-24 16:02:52,436 middleware 22000 8788 API Request: {'method': 'POST', 'path': '/api/auth/login/', 'status_code': 200, 'user': 'anonymous', 'duration_ms': 1005.99}
+INFO 2026-02-24 16:02:52,436 basehttp 22000 8788 "POST /api/auth/login/ HTTP/1.1" 200 921
+INFO 2026-02-24 16:02:52,446 basehttp 22000 8788 "OPTIONS /api/users/me/ HTTP/1.1" 200 0
+INFO 2026-02-24 16:02:52,457 middleware 22000 8788 API Request: {'method': 'GET', 'path': '/api/users/me/', 'status_code': 200, 'user': 'admin', 'duration_ms': 10.45}
+INFO 2026-02-24 16:02:52,458 basehttp 22000 8788 "GET /api/users/me/ HTTP/1.1" 200 331
+INFO 2026-02-24 16:02:52,475 basehttp 22000 8788 "OPTIONS /api/timetables/schedules/ HTTP/1.1" 200 0
+INFO 2026-02-24 16:02:52,478 basehttp 22000 8788 "OPTIONS /api/attendance/records/ HTTP/1.1" 200 0
+INFO 2026-02-24 16:02:52,480 basehttp 22000 4776 "OPTIONS /api/exams/results/ HTTP/1.1" 200 0
+INFO 2026-02-24 16:02:52,508 middleware 22000 8788 API Request: {'method': 'GET', 'path': '/api/exams/results/', 'status_code': 200, 'user': 'admin', 'duration_ms': 22.27}
+INFO 2026-02-24 16:02:52,517 basehttp 22000 8788 "GET /api/exams/results/ HTTP/1.1" 200 96
+INFO 2026-02-24 16:02:52,551 middleware 22000 4776 API Request: {'method': 'GET', 'path': '/api/attendance/records/', 'status_code': 200, 'user': 'admin', 'duration_ms': 67.1}
+INFO 2026-02-24 16:02:52,558 middleware 22000 23304 API Request: {'method': 'GET', 'path': '/api/timetables/schedules/', 'status_code': 200, 'user': 'admin', 'duration_ms': 76.88}
+INFO 2026-02-24 16:02:52,558 basehttp 22000 4776 "GET /api/attendance/records/ HTTP/1.1" 200 10867
+INFO 2026-02-24 16:02:52,558 basehttp 22000 23304 "GET /api/timetables/schedules/ HTTP/1.1" 200 12797
+INFO 2026-02-24 16:03:08,903 middleware 22000 23476 API Request: {'method': 'POST', 'path': '/api/auth/login/', 'status_code': 200, 'user': 'anonymous', 'duration_ms': 488.14}
+INFO 2026-02-24 16:03:08,904 basehttp 22000 23476 "POST /api/auth/login/ HTTP/1.1" 200 921
+INFO 2026-02-24 16:03:08,913 middleware 22000 23476 API Request: {'method': 'GET', 'path': '/api/users/me/', 'status_code': 200, 'user': 'admin', 'duration_ms': 6.48}
+INFO 2026-02-24 16:03:08,914 basehttp 22000 23476 "GET /api/users/me/ HTTP/1.1" 200 331
+INFO 2026-02-24 16:03:08,951 middleware 22000 13580 API Request: {'method': 'GET', 'path': '/api/exams/results/', 'status_code': 200, 'user': 'admin', 'duration_ms': 26.71}
+INFO 2026-02-24 16:03:08,955 basehttp 22000 13580 "GET /api/exams/results/ HTTP/1.1" 200 96
+INFO 2026-02-24 16:03:08,958 middleware 22000 23476 API Request: {'method': 'GET', 'path': '/api/timetables/schedules/', 'status_code': 200, 'user': 'admin', 'duration_ms': 40.65}
+INFO 2026-02-24 16:03:08,958 basehttp 22000 23476 "GET /api/timetables/schedules/ HTTP/1.1" 200 12797
+INFO 2026-02-24 16:03:08,971 middleware 22000 13656 API Request: {'method': 'GET', 'path': '/api/attendance/records/', 'status_code': 200, 'user': 'admin', 'duration_ms': 45.99}
+INFO 2026-02-24 16:03:08,972 basehttp 22000 13656 "GET /api/attendance/records/ HTTP/1.1" 200 10867
+INFO 2026-02-24 16:03:13,815 basehttp 22000 13580 "OPTIONS /api/academics/classes/ HTTP/1.1" 200 0
+INFO 2026-02-24 16:03:13,816 basehttp 22000 13656 "OPTIONS /api/students/profiles/ HTTP/1.1" 200 0
+INFO 2026-02-24 16:03:13,817 basehttp 22000 24300 "OPTIONS /api/fees/payments/ HTTP/1.1" 200 0
+INFO 2026-02-24 16:03:13,817 basehttp 22000 23476 "OPTIONS /api/teachers/profiles/ HTTP/1.1" 200 0
+WARNING 2026-02-24 16:03:13,835 middleware 22000 13580 API Warning 403: {'method': 'GET', 'path': '/api/teachers/profiles/', 'status_code': 403, 'user': 'admin', 'duration_ms': 18.48}
+WARNING 2026-02-24 16:03:13,835 middleware 22000 23476 API Warning 403: {'method': 'GET', 'path': '/api/students/profiles/', 'status_code': 403, 'user': 'admin', 'duration_ms': 8.33}
+WARNING 2026-02-24 16:03:13,843 log 22000 13580 Forbidden: /api/teachers/profiles/
+WARNING 2026-02-24 16:03:13,848 log 22000 23476 Forbidden: /api/students/profiles/
+WARNING 2026-02-24 16:03:13,851 basehttp 22000 13580 "GET /api/teachers/profiles/ HTTP/1.1" 403 90
+WARNING 2026-02-24 16:03:13,853 basehttp 22000 23476 "GET /api/students/profiles/ HTTP/1.1" 403 90
+INFO 2026-02-24 16:03:13,858 middleware 22000 24300 API Request: {'method': 'GET', 'path': '/api/fees/payments/', 'status_code': 200, 'user': 'admin', 'duration_ms': 36.12}
+INFO 2026-02-24 16:03:13,864 middleware 22000 20544 API Request: {'method': 'GET', 'path': '/api/attendance/records/', 'status_code': 200, 'user': 'admin', 'duration_ms': 42.74}
+INFO 2026-02-24 16:03:13,864 basehttp 22000 24300 "GET /api/fees/payments/ HTTP/1.1" 200 96
+INFO 2026-02-24 16:03:13,868 middleware 22000 13656 API Request: {'method': 'GET', 'path': '/api/academics/classes/', 'status_code': 200, 'user': 'admin', 'duration_ms': 51.45}
+INFO 2026-02-24 16:03:13,869 basehttp 22000 20544 "GET /api/attendance/records/ HTTP/1.1" 200 10867
+INFO 2026-02-24 16:03:13,869 basehttp 22000 13656 "GET /api/academics/classes/ HTTP/1.1" 200 2486
+INFO 2026-02-24 16:03:23,335 basehttp 22000 13656 "OPTIONS /api/assignments/assignments/ HTTP/1.1" 200 0
+INFO 2026-02-24 16:03:23,361 middleware 22000 13656 API Request: {'method': 'GET', 'path': '/api/assignments/assignments/', 'status_code': 200, 'user': 'admin', 'duration_ms': 22.57}
+INFO 2026-02-24 16:03:23,369 middleware 22000 20544 API Request: {'method': 'GET', 'path': '/api/timetables/schedules/', 'status_code': 200, 'user': 'admin', 'duration_ms': 34.97}
+INFO 2026-02-24 16:03:23,369 basehttp 22000 13656 "GET /api/assignments/assignments/ HTTP/1.1" 200 96
+INFO 2026-02-24 16:03:23,369 basehttp 22000 20544 "GET /api/timetables/schedules/ HTTP/1.1" 200 12797
+INFO 2026-02-24 16:03:23,375 middleware 22000 24300 API Request: {'method': 'GET', 'path': '/api/academics/classes/', 'status_code': 200, 'user': 'admin', 'duration_ms': 39.33}
+INFO 2026-02-24 16:03:23,375 basehttp 22000 24300 "GET /api/academics/classes/ HTTP/1.1" 200 2486
+WARNING 2026-02-24 16:03:28,420 middleware 22000 24300 API Warning 403: {'method': 'GET', 'path': '/api/students/profiles/', 'status_code': 403, 'user': 'admin', 'duration_ms': 9.69}
+WARNING 2026-02-24 16:03:28,420 middleware 22000 20544 API Warning 403: {'method': 'GET', 'path': '/api/teachers/profiles/', 'status_code': 403, 'user': 'admin', 'duration_ms': 8.71}
+WARNING 2026-02-24 16:03:28,420 log 22000 24300 Forbidden: /api/students/profiles/
+WARNING 2026-02-24 16:03:28,420 log 22000 20544 Forbidden: /api/teachers/profiles/
+WARNING 2026-02-24 16:03:28,420 basehttp 22000 20544 "GET /api/teachers/profiles/ HTTP/1.1" 403 90
+WARNING 2026-02-24 16:03:28,420 basehttp 22000 24300 "GET /api/students/profiles/ HTTP/1.1" 403 90
+INFO 2026-02-24 16:03:28,430 middleware 22000 23476 API Request: {'method': 'GET', 'path': '/api/fees/payments/', 'status_code': 200, 'user': 'admin', 'duration_ms': 15.27}
+INFO 2026-02-24 16:03:28,436 basehttp 22000 23476 "GET /api/fees/payments/ HTTP/1.1" 200 96
+INFO 2026-02-24 16:03:28,446 middleware 22000 13580 API Request: {'method': 'GET', 'path': '/api/attendance/records/', 'status_code': 200, 'user': 'admin', 'duration_ms': 31.85}
+INFO 2026-02-24 16:03:28,451 basehttp 22000 13580 "GET /api/attendance/records/ HTTP/1.1" 200 10867
+INFO 2026-02-24 16:03:28,457 middleware 22000 13656 API Request: {'method': 'GET', 'path': '/api/academics/classes/', 'status_code': 200, 'user': 'admin', 'duration_ms': 45.07}
+INFO 2026-02-24 16:03:28,457 basehttp 22000 13656 "GET /api/academics/classes/ HTTP/1.1" 200 2486
+INFO 2026-02-24 16:03:52,596 middleware 22000 13656 API Request: {'method': 'POST', 'path': '/api/auth/login/', 'status_code': 200, 'user': 'anonymous', 'duration_ms': 456.37}
+INFO 2026-02-24 16:03:52,596 basehttp 22000 13656 "POST /api/auth/login/ HTTP/1.1" 200 921
+INFO 2026-02-24 16:03:52,604 middleware 22000 13656 API Request: {'method': 'GET', 'path': '/api/users/me/', 'status_code': 200, 'user': 'admin', 'duration_ms': 4.03}
+INFO 2026-02-24 16:03:52,604 basehttp 22000 13656 "GET /api/users/me/ HTTP/1.1" 200 331
+INFO 2026-02-24 16:03:52,633 middleware 22000 13580 API Request: {'method': 'GET', 'path': '/api/exams/results/', 'status_code': 200, 'user': 'admin', 'duration_ms': 16.53}
+INFO 2026-02-24 16:03:52,636 basehttp 22000 13580 "GET /api/exams/results/ HTTP/1.1" 200 96
+INFO 2026-02-24 16:03:52,647 middleware 22000 13656 API Request: {'method': 'GET', 'path': '/api/timetables/schedules/', 'status_code': 200, 'user': 'admin', 'duration_ms': 32.67}
+INFO 2026-02-24 16:03:52,649 basehttp 22000 13656 "GET /api/timetables/schedules/ HTTP/1.1" 200 12797
+INFO 2026-02-24 16:03:52,664 middleware 22000 23476 API Request: {'method': 'GET', 'path': '/api/attendance/records/', 'status_code': 200, 'user': 'admin', 'duration_ms': 44.12}
+INFO 2026-02-24 16:03:52,665 basehttp 22000 23476 "GET /api/attendance/records/ HTTP/1.1" 200 10867
+INFO 2026-02-24 16:04:07,295 middleware 22000 13580 API Request: {'method': 'GET', 'path': '/api/assignments/assignments/', 'status_code': 200, 'user': 'admin', 'duration_ms': 15.26}
+INFO 2026-02-24 16:04:07,301 basehttp 22000 13580 "GET /api/assignments/assignments/ HTTP/1.1" 200 96
+INFO 2026-02-24 16:04:07,305 middleware 22000 13656 API Request: {'method': 'GET', 'path': '/api/academics/classes/', 'status_code': 200, 'user': 'admin', 'duration_ms': 26.97}
+INFO 2026-02-24 16:04:07,308 basehttp 22000 13656 "GET /api/academics/classes/ HTTP/1.1" 200 2486
+INFO 2026-02-24 16:04:07,319 middleware 22000 23476 API Request: {'method': 'GET', 'path': '/api/timetables/schedules/', 'status_code': 200, 'user': 'admin', 'duration_ms': 42.56}
+INFO 2026-02-24 16:04:07,321 basehttp 22000 23476 "GET /api/timetables/schedules/ HTTP/1.1" 200 12797
+WARNING 2026-02-24 16:04:16,527 middleware 22000 13656 API Warning 403: {'method': 'GET', 'path': '/api/teachers/profiles/', 'status_code': 403, 'user': 'admin', 'duration_ms': 9.25}
+WARNING 2026-02-24 16:04:16,532 log 22000 13656 Forbidden: /api/teachers/profiles/
+WARNING 2026-02-24 16:04:16,535 middleware 22000 23476 API Warning 403: {'method': 'GET', 'path': '/api/students/profiles/', 'status_code': 403, 'user': 'admin', 'duration_ms': 17.62}
+INFO 2026-02-24 16:04:16,536 middleware 22000 24300 API Request: {'method': 'GET', 'path': '/api/fees/payments/', 'status_code': 200, 'user': 'admin', 'duration_ms': 18.8}
+WARNING 2026-02-24 16:04:16,538 log 22000 23476 Forbidden: /api/students/profiles/
+WARNING 2026-02-24 16:04:16,545 basehttp 22000 13656 "GET /api/teachers/profiles/ HTTP/1.1" 403 90
+INFO 2026-02-24 16:04:16,545 basehttp 22000 24300 "GET /api/fees/payments/ HTTP/1.1" 200 96
+WARNING 2026-02-24 16:04:16,549 basehttp 22000 23476 "GET /api/students/profiles/ HTTP/1.1" 403 90
+INFO 2026-02-24 16:04:16,555 middleware 22000 20544 API Request: {'method': 'GET', 'path': '/api/attendance/records/', 'status_code': 200, 'user': 'admin', 'duration_ms': 37.78}
+INFO 2026-02-24 16:04:16,558 middleware 22000 13580 API Request: {'method': 'GET', 'path': '/api/academics/classes/', 'status_code': 200, 'user': 'admin', 'duration_ms': 40.52}
+INFO 2026-02-24 16:04:16,560 basehttp 22000 13580 "GET /api/academics/classes/ HTTP/1.1" 200 2486
+INFO 2026-02-24 16:04:16,560 basehttp 22000 20544 "GET /api/attendance/records/ HTTP/1.1" 200 10867
+INFO 2026-02-24 16:04:20,363 middleware 22000 20544 API Request: {'method': 'GET', 'path': '/api/timetables/schedules/', 'status_code': 200, 'user': 'admin', 'duration_ms': 28.17}
+INFO 2026-02-24 16:04:20,364 basehttp 22000 20544 "GET /api/timetables/schedules/ HTTP/1.1" 200 12797
+INFO 2026-02-24 16:04:49,211 middleware 22000 8572 API Request: {'method': 'GET', 'path': '/api/timetables/', 'status_code': 200, 'user': 'anonymous', 'duration_ms': 57.46}
+INFO 2026-02-24 16:04:49,211 basehttp 22000 8572 "GET /api/timetables/ HTTP/1.1" 200 5626
+INFO 2026-02-24 16:04:49,449 basehttp 22000 18656 "GET /static/rest_framework/css/default.css HTTP/1.1" 200 1152
+INFO 2026-02-24 16:04:49,453 basehttp 22000 18656 "GET /static/rest_framework/js/csrf.js HTTP/1.1" 200 1793
+INFO 2026-02-24 16:04:49,458 basehttp 22000 18656 "GET /static/rest_framework/js/bootstrap.min.js HTTP/1.1" 200 39680
+INFO 2026-02-24 16:04:49,465 basehttp 22000 9824 "GET /static/rest_framework/js/ajax-form.js HTTP/1.1" 200 3796
+INFO 2026-02-24 16:04:49,465 basehttp 22000 10028 "GET /static/rest_framework/css/bootstrap-tweaks.css HTTP/1.1" 200 3426
+INFO 2026-02-24 16:04:49,468 basehttp 22000 3148 "GET /static/rest_framework/css/prettify.css HTTP/1.1" 200 817
+INFO 2026-02-24 16:04:49,468 basehttp 22000 18656 "GET /static/rest_framework/js/prettify-min.js HTTP/1.1" 200 13632
+INFO 2026-02-24 16:04:49,468 basehttp 22000 9824 "GET /static/rest_framework/js/load-ajax-form.js HTTP/1.1" 200 59
+INFO 2026-02-24 16:04:49,468 basehttp 22000 10028 "GET /static/rest_framework/js/default.js HTTP/1.1" 200 1268
+INFO 2026-02-24 16:04:49,468 basehttp 22000 6616 "GET /static/rest_framework/js/jquery-3.7.1.min.js HTTP/1.1" 200 87533
+INFO 2026-02-24 16:04:49,468 basehttp 22000 8572 "GET /static/rest_framework/css/bootstrap.min.css HTTP/1.1" 200 121457
+INFO 2026-02-24 16:04:49,483 basehttp 22000 10028 "GET /static/rest_framework/img/grid.png HTTP/1.1" 200 1458
+WARNING 2026-02-24 16:04:53,114 middleware 22000 10028 API Warning 401: {'method': 'GET', 'path': '/api/timetables/schedules/', 'status_code': 401, 'user': 'anonymous', 'duration_ms': 5.18}
+WARNING 2026-02-24 16:04:53,114 log 22000 10028 Unauthorized: /api/timetables/schedules/
+WARNING 2026-02-24 16:04:53,114 basehttp 22000 10028 "GET /api/timetables/schedules/ HTTP/1.1" 401 5323
+INFO 2026-02-24 16:04:59,687 basehttp 22000 10028 "GET /admin HTTP/1.1" 301 0
+INFO 2026-02-24 16:04:59,716 basehttp 22000 8572 "GET /admin/ HTTP/1.1" 302 0
+INFO 2026-02-24 16:04:59,755 basehttp 22000 8572 "GET /admin/login/?next=/admin/ HTTP/1.1" 200 4177
+INFO 2026-02-24 16:04:59,773 basehttp 22000 8572 "GET /static/admin/css/base.css HTTP/1.1" 200 22120
+INFO 2026-02-24 16:04:59,779 basehttp 22000 3148 "GET /static/admin/css/login.css HTTP/1.1" 200 951
+INFO 2026-02-24 16:04:59,779 basehttp 22000 6616 "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2808
+INFO 2026-02-24 16:04:59,779 basehttp 22000 18656 "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2810
+INFO 2026-02-24 16:04:59,780 basehttp 22000 9824 "GET /static/admin/js/theme.js HTTP/1.1" 200 1653
+INFO 2026-02-24 16:04:59,781 basehttp 22000 8572 "GET /static/admin/css/responsive.css HTTP/1.1" 200 16565
+INFO 2026-02-24 16:04:59,787 basehttp 22000 8572 "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+INFO 2026-02-24 16:05:04,229 basehttp 22000 8572 "POST /admin/login/?next=/admin/ HTTP/1.1" 302 0
+INFO 2026-02-24 16:05:04,265 basehttp 22000 8572 "GET /admin/ HTTP/1.1" 200 22883
+INFO 2026-02-24 16:05:04,282 basehttp 22000 8572 "GET /static/admin/css/dashboard.css HTTP/1.1" 200 441
+INFO 2026-02-24 16:05:04,287 basehttp 22000 9824 "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 200 380
+INFO 2026-02-24 16:05:04,288 basehttp 22000 8572 "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 200 331
+INFO 2026-02-24 16:05:13,817 basehttp 22000 8572 "GET /admin/time_tables/timetable/ HTTP/1.1" 200 88908
+INFO 2026-02-24 16:05:13,839 basehttp 22000 6616 "GET /static/admin/js/jquery.init.js HTTP/1.1" 200 347
+INFO 2026-02-24 16:05:13,839 basehttp 22000 3148 "GET /static/admin/js/core.js HTTP/1.1" 200 6208
+INFO 2026-02-24 16:05:13,839 basehttp 22000 8572 "GET /static/admin/css/changelists.css HTTP/1.1" 200 6878
+INFO 2026-02-24 16:05:13,841 basehttp 22000 16876 "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 200 9777
+INFO 2026-02-24 16:05:13,852 basehttp 22000 8572 "GET /static/admin/js/prepopulate.js HTTP/1.1" 200 1531
+INFO 2026-02-24 16:05:13,852 basehttp 22000 3148 "GET /static/admin/js/urlify.js HTTP/1.1" 200 7887
+INFO 2026-02-24 16:05:13,853 basehttp 22000 6616 "GET /static/admin/js/actions.js HTTP/1.1" 200 8076
+INFO 2026-02-24 16:05:13,855 basehttp 22000 9824 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-24 16:05:13,862 basehttp 22000 16876 "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 200 325171
+INFO 2026-02-24 16:05:13,862 basehttp 22000 18656 "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 200 285314
+INFO 2026-02-24 16:05:13,866 basehttp 22000 6616 "GET /static/admin/img/search.svg HTTP/1.1" 200 458
+INFO 2026-02-24 16:05:13,876 basehttp 22000 6616 "GET /static/admin/js/filters.js HTTP/1.1" 200 978
+INFO 2026-02-24 16:05:13,900 basehttp 22000 6616 "GET /static/admin/img/tooltag-add.svg HTTP/1.1" 200 331
+INFO 2026-02-24 16:05:13,901 basehttp 22000 18656 "GET /static/admin/img/sorting-icons.svg HTTP/1.1" 200 1097
+INFO 2026-02-24 16:05:13,904 basehttp 22000 16876 "GET /static/admin/img/icon-viewlink.svg HTTP/1.1" 200 581
+INFO 2026-02-24 16:05:21,014 middleware 22000 16876 API Request: {'method': 'GET', 'path': '/api/timetables/', 'status_code': 200, 'user': 'anonymous', 'duration_ms': 3.41}
+INFO 2026-02-24 16:05:21,015 basehttp 22000 16876 "GET /api/timetables/ HTTP/1.1" 200 5626
+WARNING 2026-02-24 16:05:24,189 middleware 22000 16876 API Warning 404: {'method': 'GET', 'path': '/api/', 'status_code': 404, 'user': 'admin', 'duration_ms': 5.09}
+WARNING 2026-02-24 16:05:24,189 log 22000 16876 Not Found: /api/
+WARNING 2026-02-24 16:05:24,189 basehttp 22000 16876 "GET /api/ HTTP/1.1" 404 4082
+INFO 2026-02-24 16:05:44,170 middleware 22000 16876 API Request: {'method': 'GET', 'path': '/api/timetables/', 'status_code': 200, 'user': 'anonymous', 'duration_ms': 2.02}
+INFO 2026-02-24 16:05:44,173 basehttp 22000 16876 "GET /api/timetables/ HTTP/1.1" 200 5626
+WARNING 2026-02-24 16:05:48,306 middleware 22000 16876 API Warning 401: {'method': 'GET', 'path': '/api/timetables/schedules/', 'status_code': 401, 'user': 'anonymous', 'duration_ms': 3.42}
+WARNING 2026-02-24 16:05:48,307 log 22000 16876 Unauthorized: /api/timetables/schedules/
+WARNING 2026-02-24 16:05:48,308 basehttp 22000 16876 "GET /api/timetables/schedules/ HTTP/1.1" 401 5323
+WARNING 2026-02-24 16:06:01,480 middleware 22000 16876 API Warning 401: {'method': 'GET', 'path': '/api/timetables/schedules/', 'status_code': 401, 'user': 'anonymous', 'duration_ms': 1.88}
+WARNING 2026-02-24 16:06:01,483 log 22000 16876 Unauthorized: /api/timetables/schedules/
+WARNING 2026-02-24 16:06:01,483 basehttp 22000 16876 "GET /api/timetables/schedules/ HTTP/1.1" 401 5323
+WARNING 2026-02-24 16:06:08,876 middleware 22000 16876 API Warning 404: {'method': 'GET', 'path': '/api/auth', 'status_code': 404, 'user': 'admin', 'duration_ms': 5.86}
+WARNING 2026-02-24 16:06:08,879 log 22000 16876 Not Found: /api/auth
+WARNING 2026-02-24 16:06:08,880 basehttp 22000 16876 "GET /api/auth HTTP/1.1" 404 4094
+WARNING 2026-02-24 16:06:15,228 middleware 22000 16876 API Warning 404: {'method': 'GET', 'path': '/api/auth/', 'status_code': 404, 'user': 'admin', 'duration_ms': 5.82}
+WARNING 2026-02-24 16:06:15,230 log 22000 16876 Not Found: /api/auth/
+WARNING 2026-02-24 16:06:15,230 basehttp 22000 16876 "GET /api/auth/ HTTP/1.1" 404 4491
+WARNING 2026-02-24 16:06:21,302 middleware 22000 16876 API Warning 404: {'method': 'GET', 'path': '/api/auth/login', 'status_code': 404, 'user': 'admin', 'duration_ms': 4.51}
+INFO 2026-02-24 16:06:21,303 basehttp 22000 16876 "GET /api/auth/login HTTP/1.1" 301 0
+WARNING 2026-02-24 16:06:21,316 middleware 22000 18656 API Warning 405: {'method': 'GET', 'path': '/api/auth/login/', 'status_code': 405, 'user': 'anonymous', 'duration_ms': 10.52}
+WARNING 2026-02-24 16:06:21,316 log 22000 18656 Method Not Allowed: /api/auth/login/
+WARNING 2026-02-24 16:06:21,316 basehttp 22000 18656 "GET /api/auth/login/ HTTP/1.1" 405 7595
+INFO 2026-02-24 16:06:29,361 middleware 22000 18656 API Request: {'method': 'POST', 'path': '/api/auth/login/', 'status_code': 200, 'user': 'anonymous', 'duration_ms': 423.78}
+INFO 2026-02-24 16:06:29,362 basehttp 22000 18656 "POST /api/auth/login/ HTTP/1.1" 200 8957
+INFO 2026-02-24 16:06:38,507 middleware 22000 18656 API Request: {'method': 'GET', 'path': '/api/timetables/', 'status_code': 200, 'user': 'anonymous', 'duration_ms': 2.05}
+INFO 2026-02-24 16:06:38,508 basehttp 22000 18656 "GET /api/timetables/ HTTP/1.1" 200 5626
+WARNING 2026-02-24 16:06:40,455 middleware 22000 18656 API Warning 401: {'method': 'GET', 'path': '/api/timetables/slots/', 'status_code': 401, 'user': 'anonymous', 'duration_ms': 4.33}
+WARNING 2026-02-24 16:06:40,455 log 22000 18656 Unauthorized: /api/timetables/slots/
+WARNING 2026-02-24 16:06:40,455 basehttp 22000 18656 "GET /api/timetables/slots/ HTTP/1.1" 401 5303
+WARNING 2026-02-24 16:06:46,263 middleware 22000 18656 API Warning 401: {'method': 'GET', 'path': '/api/timetables/schedules/', 'status_code': 401, 'user': 'anonymous', 'duration_ms': 2.05}
+WARNING 2026-02-24 16:06:46,263 log 22000 18656 Unauthorized: /api/timetables/schedules/
+WARNING 2026-02-24 16:06:46,264 basehttp 22000 18656 "GET /api/timetables/schedules/ HTTP/1.1" 401 5323
+INFO 2026-02-24 16:06:55,231 middleware 22000 18656 API Request: {'method': 'POST', 'path': '/api/auth/login/', 'status_code': 200, 'user': 'anonymous', 'duration_ms': 457.08}
+INFO 2026-02-24 16:06:55,232 basehttp 22000 18656 "POST /api/auth/login/ HTTP/1.1" 200 8957
+INFO 2026-02-24 16:07:10,301 basehttp 22000 18656 "GET /admin/ HTTP/1.1" 200 22883
+INFO 2026-02-24 16:07:12,782 basehttp 22000 18656 "GET /admin/accounts/customuser/ HTTP/1.1" 200 86751
+INFO 2026-02-24 16:07:12,801 basehttp 22000 9824 "GET /static/admin/img/icon-yes.svg HTTP/1.1" 200 436
+INFO 2026-02-24 16:07:12,801 basehttp 22000 6616 "GET /static/admin/img/icon-no.svg HTTP/1.1" 200 560
+INFO 2026-02-24 16:07:12,805 basehttp 22000 18656 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-24 16:07:23,923 basehttp 22000 18656 "GET /admin/students/student/ HTTP/1.1" 200 61211
+INFO 2026-02-24 16:07:23,947 basehttp 22000 18656 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-24 16:07:33,617 basehttp 22000 18656 "GET /admin/accounts/customuser/ HTTP/1.1" 200 86751
+INFO 2026-02-24 16:07:33,640 basehttp 22000 18656 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-24 16:07:39,942 basehttp 22000 18656 "GET /admin/accounts/customuser/324abebd-e500-472d-ac96-6446103ae77e/change/ HTTP/1.1" 200 40837
+INFO 2026-02-24 16:07:39,963 basehttp 22000 18656 "GET /static/admin/css/forms.css HTTP/1.1" 200 8525
+INFO 2026-02-24 16:07:39,967 basehttp 22000 3148 "GET /static/admin/js/SelectFilter2.js HTTP/1.1" 200 15845
+INFO 2026-02-24 16:07:39,967 basehttp 22000 8572 "GET /static/admin/js/SelectBox.js HTTP/1.1" 200 4530
+INFO 2026-02-24 16:07:39,967 basehttp 22000 9824 "GET /static/admin/js/calendar.js HTTP/1.1" 200 9141
+INFO 2026-02-24 16:07:39,968 basehttp 22000 6616 "GET /static/admin/js/admin/DateTimeShortcuts.js HTTP/1.1" 200 19319
+INFO 2026-02-24 16:07:39,972 basehttp 22000 18656 "GET /static/admin/js/prepopulate_init.js HTTP/1.1" 200 586
+INFO 2026-02-24 16:07:39,973 basehttp 22000 3148 "GET /static/admin/css/widgets.css HTTP/1.1" 200 11973
+INFO 2026-02-24 16:07:39,974 basehttp 22000 20228 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-24 16:07:39,976 basehttp 22000 3148 "GET /static/admin/js/change_form.js HTTP/1.1" 200 606
+INFO 2026-02-24 16:07:40,015 basehttp 22000 20228 "GET /static/admin/img/icon-calendar.svg HTTP/1.1" 200 1086
+INFO 2026-02-24 16:07:40,016 basehttp 22000 18656 "GET /static/admin/img/icon-clock.svg HTTP/1.1" 200 677
+INFO 2026-02-24 16:07:40,016 basehttp 22000 3148 "GET /static/admin/img/selector-icons.svg HTTP/1.1" 200 3291
+INFO 2026-02-24 16:08:15,195 basehttp 22000 3148 "POST /admin/accounts/customuser/324abebd-e500-472d-ac96-6446103ae77e/change/ HTTP/1.1" 302 0
+INFO 2026-02-24 16:08:15,268 basehttp 22000 3148 "GET /admin/accounts/customuser/ HTTP/1.1" 200 87018
+INFO 2026-02-24 16:08:15,295 basehttp 22000 3148 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-24 16:08:27,040 basehttp 22000 3148 "GET /admin/accounts/customuser/ae8e00c2-f2ec-4568-8996-6a7af1199e68/change/ HTTP/1.1" 200 40842
+INFO 2026-02-24 16:08:27,063 basehttp 22000 3148 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-24 16:08:28,455 basehttp 22000 3148 "GET /admin/accounts/customuser/ae8e00c2-f2ec-4568-8996-6a7af1199e68/password/ HTTP/1.1" 200 22291
+INFO 2026-02-24 16:08:28,475 basehttp 22000 20228 "GET /static/admin/img/icon-alert.svg HTTP/1.1" 200 504
+INFO 2026-02-24 16:08:28,475 basehttp 22000 18656 "GET /static/admin/js/unusable_password_field.js HTTP/1.1" 200 1480
+INFO 2026-02-24 16:08:28,476 basehttp 22000 3148 "GET /static/admin/css/unusable_password_field.css HTTP/1.1" 200 663
+INFO 2026-02-24 16:08:39,880 basehttp 22000 24428 "POST /admin/accounts/customuser/ae8e00c2-f2ec-4568-8996-6a7af1199e68/password/ HTTP/1.1" 302 0
+INFO 2026-02-24 16:08:39,915 basehttp 22000 24428 "GET /admin/accounts/customuser/ae8e00c2-f2ec-4568-8996-6a7af1199e68/change/ HTTP/1.1" 200 40754
+INFO 2026-02-24 16:08:39,946 basehttp 22000 24428 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-24 16:08:41,628 basehttp 22000 24428 "GET /admin/accounts/customuser/ae8e00c2-f2ec-4568-8996-6a7af1199e68/password/ HTTP/1.1" 200 21507
+INFO 2026-02-24 16:08:56,494 basehttp 22000 24428 "POST /admin/accounts/customuser/ae8e00c2-f2ec-4568-8996-6a7af1199e68/password/ HTTP/1.1" 200 21788
+INFO 2026-02-24 16:09:00,013 basehttp 22000 24428 "GET /admin/accounts/customuser/ae8e00c2-f2ec-4568-8996-6a7af1199e68/change/ HTTP/1.1" 200 40605
+INFO 2026-02-24 16:09:00,040 basehttp 22000 24428 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-24 16:10:47,736 basehttp 22000 24428 "GET /admin/accounts/customuser/ae8e00c2-f2ec-4568-8996-6a7af1199e68/password/ HTTP/1.1" 200 21507
+INFO 2026-02-24 16:10:57,863 basehttp 22000 24428 "POST /admin/accounts/customuser/ae8e00c2-f2ec-4568-8996-6a7af1199e68/password/ HTTP/1.1" 302 0
+INFO 2026-02-24 16:10:57,899 basehttp 22000 24428 "GET /admin/accounts/customuser/ae8e00c2-f2ec-4568-8996-6a7af1199e68/change/ HTTP/1.1" 200 40978
+INFO 2026-02-24 16:10:57,924 basehttp 22000 24428 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-24 16:11:33,996 basehttp 22000 24428 "POST /admin/accounts/customuser/ae8e00c2-f2ec-4568-8996-6a7af1199e68/change/ HTTP/1.1" 302 0
+INFO 2026-02-24 16:11:34,058 basehttp 22000 24428 "GET /admin/accounts/customuser/ HTTP/1.1" 200 87020
+INFO 2026-02-24 16:11:34,088 basehttp 22000 24428 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2026-02-24 16:11:51,758 middleware 22000 22940 API Request: {'method': 'POST', 'path': '/api/auth/login/', 'status_code': 200, 'user': 'anonymous', 'duration_ms': 485.55}
+INFO 2026-02-24 16:11:51,762 basehttp 22000 22940 "POST /api/auth/login/ HTTP/1.1" 200 969
+INFO 2026-02-24 16:11:51,770 middleware 22000 22940 API Request: {'method': 'GET', 'path': '/api/users/me/', 'status_code': 200, 'user': 'acastro5385', 'duration_ms': 6.18}
+INFO 2026-02-24 16:11:51,770 basehttp 22000 22940 "GET /api/users/me/ HTTP/1.1" 200 379
+INFO 2026-02-24 16:11:51,819 middleware 22000 22940 API Request: {'method': 'GET', 'path': '/api/timetables/schedules/', 'status_code': 200, 'user': 'acastro5385', 'duration_ms': 39.15}
+INFO 2026-02-24 16:11:51,819 middleware 22000 12632 API Request: {'method': 'GET', 'path': '/api/exams/results/', 'status_code': 200, 'user': 'acastro5385', 'duration_ms': 36.29}
+INFO 2026-02-24 16:11:51,832 middleware 22000 15064 API Request: {'method': 'GET', 'path': '/api/attendance/records/', 'status_code': 200, 'user': 'acastro5385', 'duration_ms': 46.22}
+INFO 2026-02-24 16:11:51,832 basehttp 22000 22940 "GET /api/timetables/schedules/ HTTP/1.1" 200 12797
+INFO 2026-02-24 16:11:51,832 basehttp 22000 12632 "GET /api/exams/results/ HTTP/1.1" 200 1361
+INFO 2026-02-24 16:11:51,835 basehttp 22000 15064 "GET /api/attendance/records/ HTTP/1.1" 200 10867
+WARNING 2026-02-24 16:12:26,238 middleware 22000 15064 API Warning 403: {'method': 'GET', 'path': '/api/students/profiles/', 'status_code': 403, 'user': 'acastro5385', 'duration_ms': 7.56}
+WARNING 2026-02-24 16:12:26,238 middleware 22000 12632 API Warning 403: {'method': 'GET', 'path': '/api/teachers/profiles/', 'status_code': 403, 'user': 'acastro5385', 'duration_ms': 7.56}
+WARNING 2026-02-24 16:12:26,238 log 22000 15064 Forbidden: /api/students/profiles/
+WARNING 2026-02-24 16:12:26,238 log 22000 12632 Forbidden: /api/teachers/profiles/
+WARNING 2026-02-24 16:12:26,238 basehttp 22000 15064 "GET /api/students/profiles/ HTTP/1.1" 403 90
+WARNING 2026-02-24 16:12:26,244 basehttp 22000 12632 "GET /api/teachers/profiles/ HTTP/1.1" 403 90
+INFO 2026-02-24 16:12:26,265 middleware 22000 13600 API Request: {'method': 'GET', 'path': '/api/fees/payments/', 'status_code': 200, 'user': 'acastro5385', 'duration_ms': 30.25}
+INFO 2026-02-24 16:12:26,265 basehttp 22000 13600 "GET /api/fees/payments/ HTTP/1.1" 200 554
+INFO 2026-02-24 16:12:26,272 middleware 22000 23408 API Request: {'method': 'GET', 'path': '/api/attendance/records/', 'status_code': 200, 'user': 'acastro5385', 'duration_ms': 36.08}
+INFO 2026-02-24 16:12:26,272 basehttp 22000 23408 "GET /api/attendance/records/ HTTP/1.1" 200 10867
+INFO 2026-02-24 16:12:26,279 middleware 22000 22940 API Request: {'method': 'GET', 'path': '/api/academics/classes/', 'status_code': 200, 'user': 'acastro5385', 'duration_ms': 47.77}
+INFO 2026-02-24 16:12:26,279 basehttp 22000 22940 "GET /api/academics/classes/ HTTP/1.1" 200 2486
+INFO 2026-02-24 16:12:27,723 middleware 22000 22940 API Request: {'method': 'GET', 'path': '/api/timetables/schedules/', 'status_code': 200, 'user': 'acastro5385', 'duration_ms': 29.47}
+INFO 2026-02-24 16:12:27,723 basehttp 22000 22940 "GET /api/timetables/schedules/ HTTP/1.1" 200 12797
+WARNING 2026-02-24 16:12:28,590 middleware 22000 23408 API Warning 403: {'method': 'GET', 'path': '/api/teachers/profiles/', 'status_code': 403, 'user': 'acastro5385', 'duration_ms': 7.82}
+WARNING 2026-02-24 16:12:28,590 middleware 22000 22940 API Warning 403: {'method': 'GET', 'path': '/api/students/profiles/', 'status_code': 403, 'user': 'acastro5385', 'duration_ms': 10.1}
+WARNING 2026-02-24 16:12:28,592 log 22000 23408 Forbidden: /api/teachers/profiles/
+WARNING 2026-02-24 16:12:28,598 log 22000 22940 Forbidden: /api/students/profiles/
+INFO 2026-02-24 16:12:28,603 middleware 22000 12632 API Request: {'method': 'GET', 'path': '/api/fees/payments/', 'status_code': 200, 'user': 'acastro5385', 'duration_ms': 18.87}
+WARNING 2026-02-24 16:12:28,610 basehttp 22000 23408 "GET /api/teachers/profiles/ HTTP/1.1" 403 90
+INFO 2026-02-24 16:12:28,613 basehttp 22000 12632 "GET /api/fees/payments/ HTTP/1.1" 200 554
+WARNING 2026-02-24 16:12:28,613 basehttp 22000 22940 "GET /api/students/profiles/ HTTP/1.1" 403 90
+INFO 2026-02-24 16:12:28,621 middleware 22000 15064 API Request: {'method': 'GET', 'path': '/api/attendance/records/', 'status_code': 200, 'user': 'acastro5385', 'duration_ms': 36.48}
+INFO 2026-02-24 16:12:28,625 middleware 22000 13600 API Request: {'method': 'GET', 'path': '/api/academics/classes/', 'status_code': 200, 'user': 'acastro5385', 'duration_ms': 42.44}
+INFO 2026-02-24 16:12:28,625 basehttp 22000 13600 "GET /api/academics/classes/ HTTP/1.1" 200 2486
+INFO 2026-02-24 16:12:28,625 basehttp 22000 15064 "GET /api/attendance/records/ HTTP/1.1" 200 10867
+INFO 2026-02-24 16:12:29,358 middleware 22000 15064 API Request: {'method': 'GET', 'path': '/api/exams/results/', 'status_code': 200, 'user': 'acastro5385', 'duration_ms': 17.93}
+INFO 2026-02-24 16:12:29,359 basehttp 22000 15064 "GET /api/exams/results/ HTTP/1.1" 200 1361
+WARNING 2026-02-24 16:12:29,912 middleware 22000 15064 API Warning 403: {'method': 'GET', 'path': '/api/students/profiles/', 'status_code': 403, 'user': 'acastro5385', 'duration_ms': 17.09}
+WARNING 2026-02-24 16:12:29,917 log 22000 15064 Forbidden: /api/students/profiles/
+WARNING 2026-02-24 16:12:29,932 middleware 22000 13600 API Warning 403: {'method': 'GET', 'path': '/api/teachers/profiles/', 'status_code': 403, 'user': 'acastro5385', 'duration_ms': 33.82}
+INFO 2026-02-24 16:12:29,935 middleware 22000 12632 API Request: {'method': 'GET', 'path': '/api/attendance/records/', 'status_code': 200, 'user': 'acastro5385', 'duration_ms': 30.8}
+WARNING 2026-02-24 16:12:29,939 log 22000 13600 Forbidden: /api/teachers/profiles/
+WARNING 2026-02-24 16:12:29,939 basehttp 22000 15064 "GET /api/students/profiles/ HTTP/1.1" 403 90
+INFO 2026-02-24 16:12:29,943 middleware 22000 23408 API Request: {'method': 'GET', 'path': '/api/fees/payments/', 'status_code': 200, 'user': 'acastro5385', 'duration_ms': 42.23}
+WARNING 2026-02-24 16:12:29,944 basehttp 22000 13600 "GET /api/teachers/profiles/ HTTP/1.1" 403 90
+INFO 2026-02-24 16:12:29,946 basehttp 22000 12632 "GET /api/attendance/records/ HTTP/1.1" 200 10867
+INFO 2026-02-24 16:12:29,947 middleware 22000 22940 API Request: {'method': 'GET', 'path': '/api/academics/classes/', 'status_code': 200, 'user': 'acastro5385', 'duration_ms': 46.95}
+INFO 2026-02-24 16:12:29,950 basehttp 22000 23408 "GET /api/fees/payments/ HTTP/1.1" 200 554
+INFO 2026-02-24 16:12:29,950 basehttp 22000 22940 "GET /api/academics/classes/ HTTP/1.1" 200 2486
+WARNING 2026-02-24 16:12:30,391 middleware 22000 23408 API Warning 403: {'method': 'GET', 'path': '/api/teachers/profiles/', 'status_code': 403, 'user': 'acastro5385', 'duration_ms': 7.73}
+WARNING 2026-02-24 16:12:30,392 log 22000 23408 Forbidden: /api/teachers/profiles/
+WARNING 2026-02-24 16:12:30,396 basehttp 22000 23408 "GET /api/teachers/profiles/ HTTP/1.1" 403 90
+WARNING 2026-02-24 16:12:30,401 middleware 22000 22940 API Warning 403: {'method': 'GET', 'path': '/api/students/profiles/', 'status_code': 403, 'user': 'acastro5385', 'duration_ms': 21.21}
+INFO 2026-02-24 16:12:30,405 middleware 22000 13600 API Request: {'method': 'GET', 'path': '/api/fees/payments/', 'status_code': 200, 'user': 'acastro5385', 'duration_ms': 19.59}
+WARNING 2026-02-24 16:12:30,410 log 22000 22940 Forbidden: /api/students/profiles/
+INFO 2026-02-24 16:12:30,413 basehttp 22000 13600 "GET /api/fees/payments/ HTTP/1.1" 200 554
+WARNING 2026-02-24 16:12:30,420 basehttp 22000 22940 "GET /api/students/profiles/ HTTP/1.1" 403 90
+INFO 2026-02-24 16:12:30,423 middleware 22000 15064 API Request: {'method': 'GET', 'path': '/api/attendance/records/', 'status_code': 200, 'user': 'acastro5385', 'duration_ms': 38.31}
+INFO 2026-02-24 16:12:30,423 middleware 22000 12632 API Request: {'method': 'GET', 'path': '/api/academics/classes/', 'status_code': 200, 'user': 'acastro5385', 'duration_ms': 41.18}
+INFO 2026-02-24 16:12:30,423 basehttp 22000 15064 "GET /api/attendance/records/ HTTP/1.1" 200 10867
+INFO 2026-02-24 16:12:30,423 basehttp 22000 12632 "GET /api/academics/classes/ HTTP/1.1" 200 2486
+WARNING 2026-02-24 16:12:31,006 middleware 22000 15064 API Warning 403: {'method': 'GET', 'path': '/api/students/profiles/', 'status_code': 403, 'user': 'acastro5385', 'duration_ms': 7.77}
+WARNING 2026-02-24 16:12:31,013 log 22000 15064 Forbidden: /api/students/profiles/
+WARNING 2026-02-24 16:12:31,015 middleware 22000 12632 API Warning 403: {'method': 'GET', 'path': '/api/teachers/profiles/', 'status_code': 403, 'user': 'acastro5385', 'duration_ms': 15.11}
+WARNING 2026-02-24 16:12:31,015 log 22000 12632 Forbidden: /api/teachers/profiles/
+WARNING 2026-02-24 16:12:31,017 basehttp 22000 15064 "GET /api/students/profiles/ HTTP/1.1" 403 90
+INFO 2026-02-24 16:12:31,025 middleware 22000 13600 API Request: {'method': 'GET', 'path': '/api/fees/payments/', 'status_code': 200, 'user': 'acastro5385', 'duration_ms': 24.1}
+WARNING 2026-02-24 16:12:31,025 basehttp 22000 12632 "GET /api/teachers/profiles/ HTTP/1.1" 403 90
+INFO 2026-02-24 16:12:31,031 basehttp 22000 13600 "GET /api/fees/payments/ HTTP/1.1" 200 554
+INFO 2026-02-24 16:12:31,038 middleware 22000 23408 API Request: {'method': 'GET', 'path': '/api/attendance/records/', 'status_code': 200, 'user': 'acastro5385', 'duration_ms': 35.69}
+INFO 2026-02-24 16:12:31,043 middleware 22000 22940 API Request: {'method': 'GET', 'path': '/api/academics/classes/', 'status_code': 200, 'user': 'acastro5385', 'duration_ms': 42.04}
+INFO 2026-02-24 16:12:31,044 basehttp 22000 23408 "GET /api/attendance/records/ HTTP/1.1" 200 10867
+INFO 2026-02-24 16:12:31,045 basehttp 22000 22940 "GET /api/academics/classes/ HTTP/1.1" 200 2486
+WARNING 2026-02-24 16:12:31,774 middleware 22000 22940 API Warning 403: {'method': 'GET', 'path': '/api/students/profiles/', 'status_code': 403, 'user': 'acastro5385', 'duration_ms': 9.34}
+WARNING 2026-02-24 16:12:31,774 middleware 22000 23408 API Warning 403: {'method': 'GET', 'path': '/api/teachers/profiles/', 'status_code': 403, 'user': 'acastro5385', 'duration_ms': 9.34}
+WARNING 2026-02-24 16:12:31,780 log 22000 22940 Forbidden: /api/students/profiles/
+WARNING 2026-02-24 16:12:31,780 log 22000 23408 Forbidden: /api/teachers/profiles/
+INFO 2026-02-24 16:12:31,787 middleware 22000 12632 API Request: {'method': 'GET', 'path': '/api/fees/payments/', 'status_code': 200, 'user': 'acastro5385', 'duration_ms': 22.01}
+WARNING 2026-02-24 16:12:31,787 basehttp 22000 22940 "GET /api/students/profiles/ HTTP/1.1" 403 90
+WARNING 2026-02-24 16:12:31,787 basehttp 22000 23408 "GET /api/teachers/profiles/ HTTP/1.1" 403 90
+INFO 2026-02-24 16:12:31,801 basehttp 22000 12632 "GET /api/fees/payments/ HTTP/1.1" 200 554
+INFO 2026-02-24 16:12:31,802 middleware 22000 13600 API Request: {'method': 'GET', 'path': '/api/academics/classes/', 'status_code': 200, 'user': 'acastro5385', 'duration_ms': 36.27}
+INFO 2026-02-24 16:12:31,802 basehttp 22000 13600 "GET /api/academics/classes/ HTTP/1.1" 200 2486
+INFO 2026-02-24 16:12:31,809 middleware 22000 15064 API Request: {'method': 'GET', 'path': '/api/attendance/records/', 'status_code': 200, 'user': 'acastro5385', 'duration_ms': 44.4}
+INFO 2026-02-24 16:12:31,813 basehttp 22000 15064 "GET /api/attendance/records/ HTTP/1.1" 200 10867
+WARNING 2026-02-24 16:12:33,200 middleware 22000 15064 API Warning 403: {'method': 'GET', 'path': '/api/students/profiles/', 'status_code': 403, 'user': 'acastro5385', 'duration_ms': 9.48}
+WARNING 2026-02-24 16:12:33,201 log 22000 15064 Forbidden: /api/students/profiles/
+WARNING 2026-02-24 16:12:33,208 middleware 22000 13600 API Warning 403: {'method': 'GET', 'path': '/api/teachers/profiles/', 'status_code': 403, 'user': 'acastro5385', 'duration_ms': 16.72}
+WARNING 2026-02-24 16:12:33,210 basehttp 22000 15064 "GET /api/students/profiles/ HTTP/1.1" 403 90
+INFO 2026-02-24 16:12:33,219 middleware 22000 23408 API Request: {'method': 'GET', 'path': '/api/fees/payments/', 'status_code': 200, 'user': 'acastro5385', 'duration_ms': 23.95}
+WARNING 2026-02-24 16:12:33,219 log 22000 13600 Forbidden: /api/teachers/profiles/
+INFO 2026-02-24 16:12:33,228 middleware 22000 22940 API Request: {'method': 'GET', 'path': '/api/attendance/records/', 'status_code': 200, 'user': 'acastro5385', 'duration_ms': 31.8}
+INFO 2026-02-24 16:12:33,232 basehttp 22000 23408 "GET /api/fees/payments/ HTTP/1.1" 200 554
+WARNING 2026-02-24 16:12:33,232 basehttp 22000 13600 "GET /api/teachers/profiles/ HTTP/1.1" 403 90
+INFO 2026-02-24 16:12:33,232 basehttp 22000 22940 "GET /api/attendance/records/ HTTP/1.1" 200 10867
+INFO 2026-02-24 16:12:33,235 middleware 22000 12632 API Request: {'method': 'GET', 'path': '/api/academics/classes/', 'status_code': 200, 'user': 'acastro5385', 'duration_ms': 41.77}
+INFO 2026-02-24 16:12:33,235 basehttp 22000 12632 "GET /api/academics/classes/ HTTP/1.1" 200 2486
+INFO 2026-02-24 16:12:58,224 middleware 22000 24428 API Request: {'method': 'GET', 'path': '/api/timetables/', 'status_code': 200, 'user': 'anonymous', 'duration_ms': 3.28}
+INFO 2026-02-24 16:12:58,225 basehttp 22000 24428 "GET /api/timetables/ HTTP/1.1" 200 5626
+WARNING 2026-02-24 16:13:00,571 middleware 22000 24428 API Warning 401: {'method': 'GET', 'path': '/api/timetables/schedules/', 'status_code': 401, 'user': 'anonymous', 'duration_ms': 0.0}
+WARNING 2026-02-24 16:13:00,571 log 22000 24428 Unauthorized: /api/timetables/schedules/
+WARNING 2026-02-24 16:13:00,579 basehttp 22000 24428 "GET /api/timetables/schedules/ HTTP/1.1" 401 5323
+WARNING 2026-02-24 16:13:07,774 middleware 22000 24428 API Warning 404: {'method': 'GET', 'path': '/api/tauth/login', 'status_code': 404, 'user': 'admin', 'duration_ms': 4.64}
+WARNING 2026-02-24 16:13:07,774 log 22000 24428 Not Found: /api/tauth/login
+WARNING 2026-02-24 16:13:07,774 basehttp 22000 24428 "GET /api/tauth/login HTTP/1.1" 404 4115
+WARNING 2026-02-24 16:13:13,313 middleware 22000 24428 API Warning 404: {'method': 'GET', 'path': '/api/auth/login', 'status_code': 404, 'user': 'admin', 'duration_ms': 3.08}
+INFO 2026-02-24 16:13:13,313 basehttp 22000 24428 "GET /api/auth/login HTTP/1.1" 301 0
+WARNING 2026-02-24 16:13:13,322 middleware 22000 9628 API Warning 405: {'method': 'GET', 'path': '/api/auth/login/', 'status_code': 405, 'user': 'anonymous', 'duration_ms': 7.66}
+WARNING 2026-02-24 16:13:13,322 log 22000 9628 Method Not Allowed: /api/auth/login/
+WARNING 2026-02-24 16:13:13,323 basehttp 22000 9628 "GET /api/auth/login/ HTTP/1.1" 405 7595
+INFO 2026-02-24 16:13:16,655 middleware 22000 9628 API Request: {'method': 'POST', 'path': '/api/auth/login/', 'status_code': 200, 'user': 'anonymous', 'duration_ms': 413.35}
+INFO 2026-02-24 16:13:16,655 basehttp 22000 9628 "POST /api/auth/login/ HTTP/1.1" 200 8961
+INFO 2026-02-24 16:13:27,773 middleware 22000 9628 API Request: {'method': 'GET', 'path': '/api/timetables/', 'status_code': 200, 'user': 'anonymous', 'duration_ms': 3.01}
+INFO 2026-02-24 16:13:27,774 basehttp 22000 9628 "GET /api/timetables/ HTTP/1.1" 200 5626
+WARNING 2026-02-24 16:13:29,094 middleware 22000 9628 API Warning 401: {'method': 'GET', 'path': '/api/timetables/schedules/', 'status_code': 401, 'user': 'anonymous', 'duration_ms': 1.7}
+WARNING 2026-02-24 16:13:29,096 log 22000 9628 Unauthorized: /api/timetables/schedules/
+WARNING 2026-02-24 16:13:29,096 basehttp 22000 9628 "GET /api/timetables/schedules/ HTTP/1.1" 401 5323

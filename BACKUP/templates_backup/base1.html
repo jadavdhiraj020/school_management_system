@@ -1,0 +1,28 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Boxicons CSS -->
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="{% static 'css/styles1.css' %}"/>
+
+
+
+    {% block title %}BASE Page{% endblock %}
+  </head>
+
+  <body>
+    {% include "navbar1.html" %} {% include 'sidebar1.html' %}
+    {% block content %}
+    {% endblock %}
+
+<script src="{% static 'js/scripts1.js' %}"></script>
+
+  </body>
+</html>
